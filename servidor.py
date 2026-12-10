@@ -27,6 +27,7 @@ import dicas
 import fontes
 import imigracao
 import noticias
+import vistos
 from config import BANCO, INTERVALO_MIN, MOEDAS, PAR_CRUZADO, PAR_PRINCIPAL, PARES
 
 PORTA = 8050
@@ -317,6 +318,16 @@ PAISES_JORNAL = {"espanha": "ES", "portugal": "PT"}
 @app.get("/imigracao")
 def pagina_imigracao():
     return redirect("/imigracao/espanha")
+
+
+@app.get("/imigracao/vistos")
+def pagina_vistos():
+    return send_from_directory(WEB, "vistos.html", max_age=0)
+
+
+@app.get("/api/vistos")
+def api_vistos():
+    return jsonify(vistos.painel(imigracao.ler(30)))
 
 
 @app.get("/imigracao/<pais>")

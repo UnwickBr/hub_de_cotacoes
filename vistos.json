@@ -1,0 +1,3373 @@
+{
+  "perfil": "Brasileiro, sem outra cidadania europeia",
+  "conferido_em": "2026-12-10",
+  "aviso": "Resumo de fontes públicas, conferido na data indicada. Regras de imigração mudam; confirme no consulado ou num advogado antes de decidir.",
+  "paises": {
+    "PT": {
+      "nome": "Portugal",
+      "salario_minimo": 920,
+      "salario_minimo_txt": "Salário mínimo 2026: €920/mês (Decreto-Lei 139/2025)",
+      "salario_minimo_fonte": {
+        "titulo": "DGERT: retribuição mínima mensal garantida 2026",
+        "url": "https://www.dgert.gov.pt/retribuicao-minima-mensal-garantida-para-2026",
+        "tipo": "oficial"
+      },
+      "anos_cidadania": 7,
+      "anos_cidadania_fonte": {
+        "titulo": "Nova Lei da Nacionalidade 2026 (Lei Orgânica 1/2026): 7 anos para lusófonos",
+        "url": "https://clubedopassaporte.com/blog/cidadania-portuguesa/nova-lei-da-nacionalidade-portuguesa-em-2026/",
+        "tipo": "escritório"
+      },
+      "mesmo_idioma": true,
+      "fila_aima": true,
+      "fila_fonte": {
+        "titulo": "Crise na AIMA e os prazos de residência (2026)",
+        "url": "https://www.eurobra.com.br/2026/01/10/2026-crise-na-aima-e-o-impacto-da-nova-diretiva-europeia-nos-prazos-de-residencia/",
+        "tipo": "imprensa"
+      },
+      "palavras_gerais": "lei d[eo]s? estrangeiros|lei 6[12]/202|aima|nacionalidade"
+    },
+    "ES": {
+      "nome": "Espanha",
+      "salario_minimo": 1424.5,
+      "salario_minimo_txt": "Salário mínimo (SMI) 2026: €1.221 em 14 pagas = €1.424,50/mês em 12 (RD 126/2026)",
+      "salario_minimo_fonte": {
+        "titulo": "BOE: Real Decreto 126/2026 (SMI 2026)",
+        "url": "https://boe.es/buscar/act.php?id=BOE-A-2026-3815",
+        "tipo": "oficial"
+      },
+      "anos_cidadania": 2,
+      "anos_cidadania_fonte": {
+        "titulo": "Nacionalidade espanhola: 2 anos para ibero-americanos, Brasil incluído (art. 22 do Código Civil)",
+        "url": "https://masanet.es/blog/nacionalidad-espanola-por-residencia-2-anos",
+        "tipo": "escritório"
+      },
+      "mesmo_idioma": false,
+      "fila_aima": false,
+      "palavras_gerais": "extranjer[ií]a|pp y vox|vox y (el )?pp|regularizaci"
+    }
+  },
+  "vistos": [
+    {
+      "id": "pt-d8",
+      "pais": "PT",
+      "codigo": "D8",
+      "nome": "Nômade digital",
+      "para_quem": "Quem trabalha remoto para empresa ou clientes de fora de Portugal.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 3680,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Renda média de €3.680/mês nos últimos 3 meses (4 salários mínimos).",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "A renda precisa vir de fora de Portugal; clientes só portugueses não servem (aí o caminho é o D1 ou D2).",
+          "fonte": 1,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Dependentes: +50% do salário mínimo por adulto e +30% por filho.",
+          "fonte": 1,
+          "status": "a conferir"
+        },
+        {
+          "texto": "Pedido presencial no VFS Global no Brasil; depois, agendamento na AIMA em Portugal.",
+          "fonte": 0,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Visto de 4 meses, depois autorização de residência na AIMA. Residência permanente após 5 anos; nacionalidade após 7.",
+      "fontes": [
+        {
+          "titulo": "Como ser nômade digital em Portugal: visto D8 em 2026",
+          "url": "https://www.cidadaniaevisto.com.br/blog/como-ser-nomade-digital-em-portugal",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Visto D8 Portugal 2026: requisitos e fiscalidade",
+          "url": "https://portugalpropertyinvest.com/pt/blog/visto-d8-nomada-digital-portugal-guia-completo-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para nómadas digitais (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: perguntas frequentes (agendamento desde 17/04/2026)",
+          "url": "https://vfsglobal.com/portugal/brazil/faqs.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para atividade profissional subordinada (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visto D4 Portugal 2026: requisitos, documentos e prazos",
+          "url": "https://www.cidadaniaevisto.com.br/blog/visto-d4-portugal-2026-requisitos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "AIMA: perguntas frequentes",
+          "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "n[oô]mad|nómada|\\bd8\\b|trabalho remoto",
+      "passos": [
+        {
+          "titulo": "1. Preparar os documentos no Brasil",
+          "itens": [
+            {
+              "texto": "Passaporte com validade de pelo menos 3 meses além do fim da estada prevista, e fotocópia da página biográfica.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de Antecedentes Criminais da Polícia Federal (emitida no gov.br), para maiores de 16 anos. Se morou em outro país no último ano, também a certidão desse país.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Validade da certidão: a checklist diz 90 dias, mas a página do VFS pede emitida nos últimos 30 dias. Tire a mais recente possível, perto da data de entrega.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Apostilar a certidão (Apostila de Haia, em cartório). Sem apostila, o documento não é aceito.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de viagem que cubra despesas médicas, urgência e repatriamento, OU o Certificado PB4 do Ministério da Saúde (gov.br), válido até o fim do visto. Brasileiros (CPLP) podem ser dispensados do seguro: veja o item CPLP abaixo.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "2 fotos 3x4 iguais, atuais, fundo branco, boa resolução, rosto livre (sem chapéu, boné, cabelo ou brincos cobrindo). Uma vai colada no formulário. Foto fora do padrão = processo não recebido.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário de pedido de visto nacional preenchido inteiro (digitado ou à mão com caneta preta) e assinado igual ao passaporte, no campo \"Assinatura\" da última página.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Checklist do VFS do seu tipo de visto impresso em 2 vias, com o cabeçalho preenchido (nome, e-mail, telefone, motivo da viagem).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Termo de ciência e anuência do VFS, assinado.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se for estrangeiro morando no Brasil: comprovante de situação regular no Brasil, válido além do fim do visto pedido.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Documentos específicos do D8 (checklist oficial)",
+          "itens": [
+            {
+              "texto": "Se for empregado: contrato de trabalho OU declaração do empregador comprovando o vínculo.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se for autônomo: contrato de sociedade OU contrato de prestação de serviços OU documento que demonstre serviços prestados a uma ou mais empresas.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de renda média dos últimos 3 meses de pelo menos 4 salários mínimos portugueses (€3.680/mês em 2026).",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Documento que comprove sua residência fiscal.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "A página do VFS descreve o D8 para contrato de trabalho remoto com empresa de fora de Portugal de duração superior a 1 ano.",
+              "fonte": 3,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "Dispensas para brasileiros (Acordo de Mobilidade CPLP)",
+          "itens": [
+            {
+              "texto": "Dispensados de apresentar: seguro e passagem de retorno ao Brasil.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios de subsistência podem ser substituídos por termo de responsabilidade com assinatura reconhecida, de cidadão português ou estrangeiro com residência em Portugal, garantindo alimentação, alojamento e custos de afastamento acompanhado da declaração de IRS do último ano e do extrato bancário dos últimos 3 meses de quem assina.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Agendar e entregar no VFS",
+          "itens": [
+            {
+              "texto": "Agendar no site do VFS Global Portugal/Brasil (vfsglobal.com/portugal/brazil), com reconhecimento facial. Só o próprio requerente agenda; advogado não pode agendar, mas pode entregar com procuração.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atendimento é presencial em 10 cidades: São Paulo, Rio de Janeiro, Salvador, Brasília, Belo Horizonte, Belém, Fortaleza, Recife, Curitiba e Porto Alegre. Desde 17/04/2026 não se aceita pedido pelo correio.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Organizar os documentos na ordem exata da checklist, em folhas A4 brancas, só frente, sem grampos, clipes, post-its, capas ou pastas. Cada pedido num envelope próprio.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Chegar 15 minutos antes. Não é permitido celular nem eletrônicos dentro do VFS; acompanhante só para menor ou pessoa com necessidade especial.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Levar o passaporte original: ele fica retido durante toda a análise. Os outros documentos não são devolvidos: guarde cópias.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Faltou algum documento? Assinando um termo de compromisso, você tem 5 dias úteis para entregar o que faltou, sem reagendar.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se entregar com documento em falta, preencha a Declaração (última página da checklist): a falta pode levar à recusa, e o consulado pode pedir outros documentos.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Pagar as taxas",
+          "itens": [
+            {
+              "texto": "Visto de residência: R$ 819,00 = taxa consular R$ 667,33 + taxa de processamento R$ 151,67 (cotação de 01/09/2026), mais serviços opcionais do VFS.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento no dia com cartão de débito (Visa, Master, Elo) ou crédito, ou por depósito na conta do VFS (levar comprovante original). Não aceitam dinheiro nem transferência.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se o visto for recusado, as taxas não são devolvidas.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Acompanhar a decisão",
+          "itens": [
+            {
+              "texto": "Acompanhar no site do VFS (\"Acompanhe o seu pedido\") com data de nascimento e número de protocolo; SMS é opcional e pago.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Não há prazo garantido: o VFS informa que os prazos variam. Comunicações do consulado chegam pelo e-mail do campo 19 do formulário.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar em Portugal",
+          "itens": [
+            {
+              "texto": "O visto de residência permite entrar em Portugal; depois é preciso pedir a autorização de residência na AIMA dentro da validade do visto (em geral 4 meses).",
+              "fonte": 7,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Na AIMA: agendar, comparecer com passaporte, visto e os mesmos documentos, e fazer a biometria. A fila costuma ser longa (veja a nota).",
+              "fonte": 8,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Algumas fontes citam NIF português e comprovante de alojamento na documentação do D8; não constam na checklist oficial.",
+              "fonte": 0,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-d7",
+      "pais": "PT",
+      "codigo": "D7",
+      "nome": "Rendimentos passivos",
+      "para_quem": "Quem vive de aposentadoria, aluguéis, dividendos ou outra renda que não depende de trabalhar.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 920,
+        "renda_passiva": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Renda passiva de pelo menos €920/mês (1 salário mínimo); casal ≈ €1.380.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Cônjuge +50% e cada filho +30% do valor do titular.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Não há valor fixado em lei: consulados e AIMA usam o salário mínimo como referência.",
+          "fonte": 1,
+          "status": "a conferir"
+        },
+        {
+          "texto": "Lista oficial de documentos do visto de residência (MNE).",
+          "fonte": 2,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Visto de 4 meses, depois autorização de residência na AIMA. Residência permanente após 5 anos; nacionalidade após 7.",
+      "fontes": [
+        {
+          "titulo": "Portugal D7: renda passiva exigida em 2026 (€920/mês)",
+          "url": "https://www.apoiojuridico-imigracao.com/blog/portugal-d7-passive-income-visa-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Portuguese Passive Income (D7) Visa in 2026",
+          "url": "https://immigrantinvest.com/blog/portugal-d7-visa-income-requirements/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "MNE: documentação instrutória do visto de residência",
+          "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para reformados e quem vive de rendimentos (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/6-Residence-visa-for-the-establishment-of-residence-of-retired-people,-religious-people-and-people-who-live-off-their-income.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: perguntas frequentes (agendamento desde 17/04/2026)",
+          "url": "https://vfsglobal.com/portugal/brazil/faqs.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para atividade profissional subordinada (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visto D4 Portugal 2026: requisitos, documentos e prazos",
+          "url": "https://www.cidadaniaevisto.com.br/blog/visto-d4-portugal-2026-requisitos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "AIMA: perguntas frequentes",
+          "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "\\bd7\\b|rendimentos passivos|aposentad|reformad",
+      "passos": [
+        {
+          "titulo": "1. Preparar os documentos no Brasil",
+          "itens": [
+            {
+              "texto": "Passaporte com validade de pelo menos 3 meses além do fim da estada prevista, e fotocópia da página biográfica.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de Antecedentes Criminais da Polícia Federal (emitida no gov.br), para maiores de 16 anos. Se morou em outro país no último ano, também a certidão desse país.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Validade da certidão: a checklist diz 90 dias, mas a página do VFS pede emitida nos últimos 30 dias. Tire a mais recente possível, perto da data de entrega.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Apostilar a certidão (Apostila de Haia, em cartório). Sem apostila, o documento não é aceito.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de viagem que cubra despesas médicas, urgência e repatriamento, OU o Certificado PB4 do Ministério da Saúde (gov.br), válido até o fim do visto. Brasileiros (CPLP) podem ser dispensados do seguro: veja o item CPLP abaixo.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "2 fotos 3x4 iguais, atuais, fundo branco, boa resolução, rosto livre (sem chapéu, boné, cabelo ou brincos cobrindo). Uma vai colada no formulário. Foto fora do padrão = processo não recebido.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário de pedido de visto nacional preenchido inteiro (digitado ou à mão com caneta preta) e assinado igual ao passaporte, no campo \"Assinatura\" da última página.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Checklist do VFS do seu tipo de visto impresso em 2 vias, com o cabeçalho preenchido (nome, e-mail, telefone, motivo da viagem).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Termo de ciência e anuência do VFS, assinado.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se for estrangeiro morando no Brasil: comprovante de situação regular no Brasil, válido além do fim do visto pedido.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Documentos específicos do D7 (checklist oficial)",
+          "itens": [
+            {
+              "texto": "Comprovante de meios de subsistência para pelo menos 12 meses (Portaria 1563/2007, art. 2.º, n.º 2): referência de 1 salário mínimo por mês, €920 em 2026.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Aposentados: comprovante do valor da aposentadoria e da garantia de que vai recebê-la (ou de outros rendimentos) em Portugal.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Quem vive de rendimentos: comprovantes da existência e do valor dos rendimentos de bens móveis ou imóveis, propriedade intelectual ou aplicações financeiras, E comprovante de que esses rendimentos estão disponíveis em Portugal.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Dispensas para brasileiros (Acordo de Mobilidade CPLP)",
+          "itens": [
+            {
+              "texto": "Dispensados de apresentar: seguro e passagem de retorno ao Brasil.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios de subsistência podem ser substituídos por termo de responsabilidade com assinatura reconhecida, de cidadão português ou estrangeiro com residência em Portugal, garantindo alimentação, alojamento e custos de afastamento acompanhado da declaração de IRS do último ano e do extrato bancário dos últimos 3 meses de quem assina.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Agendar e entregar no VFS",
+          "itens": [
+            {
+              "texto": "Agendar no site do VFS Global Portugal/Brasil (vfsglobal.com/portugal/brazil), com reconhecimento facial. Só o próprio requerente agenda; advogado não pode agendar, mas pode entregar com procuração.",
+              "fonte": 6,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atendimento é presencial em 10 cidades: São Paulo, Rio de Janeiro, Salvador, Brasília, Belo Horizonte, Belém, Fortaleza, Recife, Curitiba e Porto Alegre. Desde 17/04/2026 não se aceita pedido pelo correio.",
+              "fonte": 6,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Organizar os documentos na ordem exata da checklist, em folhas A4 brancas, só frente, sem grampos, clipes, post-its, capas ou pastas. Cada pedido num envelope próprio.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Chegar 15 minutos antes. Não é permitido celular nem eletrônicos dentro do VFS; acompanhante só para menor ou pessoa com necessidade especial.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Levar o passaporte original: ele fica retido durante toda a análise. Os outros documentos não são devolvidos: guarde cópias.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Faltou algum documento? Assinando um termo de compromisso, você tem 5 dias úteis para entregar o que faltou, sem reagendar.",
+              "fonte": 6,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se entregar com documento em falta, preencha a Declaração (última página da checklist): a falta pode levar à recusa, e o consulado pode pedir outros documentos.",
+              "fonte": 7,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Pagar as taxas",
+          "itens": [
+            {
+              "texto": "Visto de residência: R$ 819,00 = taxa consular R$ 667,33 + taxa de processamento R$ 151,67 (cotação de 01/09/2026), mais serviços opcionais do VFS.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento no dia com cartão de débito (Visa, Master, Elo) ou crédito, ou por depósito na conta do VFS (levar comprovante original). Não aceitam dinheiro nem transferência.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se o visto for recusado, as taxas não são devolvidas.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Acompanhar a decisão",
+          "itens": [
+            {
+              "texto": "Acompanhar no site do VFS (\"Acompanhe o seu pedido\") com data de nascimento e número de protocolo; SMS é opcional e pago.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Não há prazo garantido: o VFS informa que os prazos variam. Comunicações do consulado chegam pelo e-mail do campo 19 do formulário.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar em Portugal",
+          "itens": [
+            {
+              "texto": "O visto de residência permite entrar em Portugal; depois é preciso pedir a autorização de residência na AIMA dentro da validade do visto (em geral 4 meses).",
+              "fonte": 8,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Na AIMA: agendar, comparecer com passaporte, visto e os mesmos documentos, e fazer a biometria. A fila costuma ser longa (veja a nota).",
+              "fonte": 9,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-d1",
+      "pais": "PT",
+      "codigo": "D1",
+      "nome": "Trabalho com contrato",
+      "para_quem": "Quem já tem um emprego garantido numa empresa em Portugal.",
+      "disponivel": true,
+      "criterios": {
+        "oferta_emprego": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Contrato de trabalho, promessa de contrato ou declaração do empregador.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Habilitação para a profissão, se ela for regulamentada em Portugal.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "A autorização de residência exige contrato nos termos da lei e inscrição na Segurança Social.",
+          "fonte": 1,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Visto de 4 meses, depois autorização de residência na AIMA. Residência permanente após 5 anos; nacionalidade após 7.",
+      "fontes": [
+        {
+          "titulo": "MNE: documentação instrutória do visto de residência",
+          "url": "https://vistos.mne.gov.pt/pt/vistos-nacionais/documentacao-instrutoria/residencia",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Lei 23/2007 (Lei de Estrangeiros), versão consolidada",
+          "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para atividade profissional subordinada (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: perguntas frequentes (agendamento desde 17/04/2026)",
+          "url": "https://vfsglobal.com/portugal/brazil/faqs.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visto D4 Portugal 2026: requisitos, documentos e prazos",
+          "url": "https://www.cidadaniaevisto.com.br/blog/visto-d4-portugal-2026-requisitos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "AIMA: perguntas frequentes",
+          "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "\\bd1\\b|contrato de trabalho|visto de trabalho|vistos de trabalho",
+      "passos": [
+        {
+          "titulo": "1. Preparar os documentos no Brasil",
+          "itens": [
+            {
+              "texto": "Passaporte com validade de pelo menos 3 meses além do fim da estada prevista, e fotocópia da página biográfica.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de Antecedentes Criminais da Polícia Federal (emitida no gov.br), para maiores de 16 anos. Se morou em outro país no último ano, também a certidão desse país.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Validade da certidão: a checklist diz 90 dias, mas a página do VFS pede emitida nos últimos 30 dias. Tire a mais recente possível, perto da data de entrega.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Apostilar a certidão (Apostila de Haia, em cartório). Sem apostila, o documento não é aceito.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de viagem que cubra despesas médicas, urgência e repatriamento, OU o Certificado PB4 do Ministério da Saúde (gov.br), válido até o fim do visto. Brasileiros (CPLP) podem ser dispensados do seguro: veja o item CPLP abaixo.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "2 fotos 3x4 iguais, atuais, fundo branco, boa resolução, rosto livre (sem chapéu, boné, cabelo ou brincos cobrindo). Uma vai colada no formulário. Foto fora do padrão = processo não recebido.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário de pedido de visto nacional preenchido inteiro (digitado ou à mão com caneta preta) e assinado igual ao passaporte, no campo \"Assinatura\" da última página.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Checklist do VFS do seu tipo de visto impresso em 2 vias, com o cabeçalho preenchido (nome, e-mail, telefone, motivo da viagem).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Termo de ciência e anuência do VFS, assinado.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se for estrangeiro morando no Brasil: comprovante de situação regular no Brasil, válido além do fim do visto pedido.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Documentos específicos do D1 (checklist oficial)",
+          "itens": [
+            {
+              "texto": "Contrato de trabalho OU promessa de contrato OU manifestação individualizada de interesse do empregador.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de habilitação para a profissão, se ela for regulamentada em Portugal.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios de subsistência: valem os do contrato ou promessa de contrato, ou termo de responsabilidade com assinatura reconhecida da empresa que acolhe o trabalhador.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "O VFS descreve o contrato como superior a 9 meses, em regime subordinado. Este visto exige agendamento específico.",
+              "fonte": 3,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "Dispensas para brasileiros (Acordo de Mobilidade CPLP)",
+          "itens": [
+            {
+              "texto": "Dispensados de apresentar: seguro e passagem de retorno ao Brasil.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios de subsistência podem ser substituídos por termo de responsabilidade com assinatura reconhecida, de cidadão português ou estrangeiro com residência em Portugal, garantindo alimentação, alojamento e custos de afastamento.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Agendar e entregar no VFS",
+          "itens": [
+            {
+              "texto": "Agendar no site do VFS Global Portugal/Brasil (vfsglobal.com/portugal/brazil), com reconhecimento facial. Só o próprio requerente agenda; advogado não pode agendar, mas pode entregar com procuração.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atendimento é presencial em 10 cidades: São Paulo, Rio de Janeiro, Salvador, Brasília, Belo Horizonte, Belém, Fortaleza, Recife, Curitiba e Porto Alegre. Desde 17/04/2026 não se aceita pedido pelo correio.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Organizar os documentos na ordem exata da checklist, em folhas A4 brancas, só frente, sem grampos, clipes, post-its, capas ou pastas. Cada pedido num envelope próprio.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Chegar 15 minutos antes. Não é permitido celular nem eletrônicos dentro do VFS; acompanhante só para menor ou pessoa com necessidade especial.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Levar o passaporte original: ele fica retido durante toda a análise. Os outros documentos não são devolvidos: guarde cópias.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Faltou algum documento? Assinando um termo de compromisso, você tem 5 dias úteis para entregar o que faltou, sem reagendar.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se entregar com documento em falta, preencha a Declaração (última página da checklist): a falta pode levar à recusa, e o consulado pode pedir outros documentos.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Pagar as taxas",
+          "itens": [
+            {
+              "texto": "Visto de residência: R$ 819,00 = taxa consular R$ 667,33 + taxa de processamento R$ 151,67 (cotação de 01/09/2026), mais serviços opcionais do VFS.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento no dia com cartão de débito (Visa, Master, Elo) ou crédito, ou por depósito na conta do VFS (levar comprovante original). Não aceitam dinheiro nem transferência.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se o visto for recusado, as taxas não são devolvidas.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Acompanhar a decisão",
+          "itens": [
+            {
+              "texto": "Acompanhar no site do VFS (\"Acompanhe o seu pedido\") com data de nascimento e número de protocolo; SMS é opcional e pago.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Não há prazo garantido: o VFS informa que os prazos variam. Comunicações do consulado chegam pelo e-mail do campo 19 do formulário.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar em Portugal",
+          "itens": [
+            {
+              "texto": "O visto de residência permite entrar em Portugal; depois é preciso pedir a autorização de residência na AIMA dentro da validade do visto (em geral 4 meses).",
+              "fonte": 6,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Na AIMA: agendar, comparecer com passaporte, visto e os mesmos documentos, e fazer a biometria. A fila costuma ser longa (veja a nota).",
+              "fonte": 7,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Para a autorização de residência: contrato de trabalho nos termos da lei e inscrição na Segurança Social.",
+              "fonte": 1,
+              "status": "confirmado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-d4",
+      "pais": "PT",
+      "codigo": "D4",
+      "nome": "Estudo (ensino superior)",
+      "para_quem": "Quem foi aceito em graduação, mestrado ou doutorado de mais de um ano.",
+      "disponivel": true,
+      "criterios": {
+        "matricula": true,
+        "custo_estudos": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Matrícula ou aceite numa instituição reconhecida (A3ES, DGEstE ou IEFP).",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Brasileiros admitidos no ensino superior são dispensados de provar meios de subsistência (checklist oficial do VFS).",
+          "fonte": 2,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Desde a Lei 62/2026 (set/2026), não dá mais para entrar como turista e pedir a residência de estudante já em Portugal.",
+          "fonte": 0,
+          "status": "a conferir"
+        },
+        {
+          "texto": "Pode trabalhar, desde que seja compatível com os estudos.",
+          "fonte": 1,
+          "status": "a conferir"
+        }
+      ],
+      "caminho": "Visto de 4 meses, depois autorização de residência na AIMA, renovada durante o curso.",
+      "fontes": [
+        {
+          "titulo": "Visto D4 Portugal 2026: requisitos, documentos e prazos",
+          "url": "https://www.cidadaniaevisto.com.br/blog/visto-d4-portugal-2026-requisitos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Portugal D4 Student Visa 2026",
+          "url": "https://movingto.com/pt/d4-visa-portugal",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para estudo e investigação (05/09/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: perguntas frequentes (agendamento desde 17/04/2026)",
+          "url": "https://vfsglobal.com/portugal/brazil/faqs.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para atividade profissional subordinada (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "AIMA: perguntas frequentes",
+          "url": "https://aima.gov.pt/pt/perguntas-frequentes-faq-s",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "\\bd4\\b|estudante|ensino superior|universidad",
+      "passos": [
+        {
+          "titulo": "1. Preparar os documentos no Brasil",
+          "itens": [
+            {
+              "texto": "Passaporte com validade de pelo menos 3 meses além do fim da estada prevista, e fotocópia da página biográfica.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de Antecedentes Criminais da Polícia Federal (emitida no gov.br), para maiores de 16 anos. Se morou em outro país no último ano, também a certidão desse país.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Validade da certidão: a checklist diz 90 dias, mas a página do VFS pede emitida nos últimos 30 dias. Tire a mais recente possível, perto da data de entrega.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Apostilar a certidão (Apostila de Haia, em cartório). Sem apostila, o documento não é aceito.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de viagem que cubra despesas médicas, urgência e repatriamento, OU o Certificado PB4 do Ministério da Saúde (gov.br), válido até o fim do visto. Brasileiros (CPLP) podem ser dispensados do seguro: veja o item CPLP abaixo.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "2 fotos 3x4 iguais, atuais, fundo branco, boa resolução, rosto livre (sem chapéu, boné, cabelo ou brincos cobrindo). Uma vai colada no formulário. Foto fora do padrão = processo não recebido.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário de pedido de visto nacional preenchido inteiro (digitado ou à mão com caneta preta) e assinado igual ao passaporte, no campo \"Assinatura\" da última página.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Checklist do VFS do seu tipo de visto impresso em 2 vias, com o cabeçalho preenchido (nome, e-mail, telefone, motivo da viagem).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Termo de ciência e anuência do VFS, assinado.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se for estrangeiro morando no Brasil: comprovante de situação regular no Brasil, válido além do fim do visto pedido.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Documentos específicos do D4, ensino superior (checklist oficial)",
+          "itens": [
+            {
+              "texto": "Comprovante de que foi aceito (ou preenche as condições de admissão) numa instituição de ensino superior, e de que tem recursos para frequentar o curso.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de saúde, ou equivalente, que cubra toda a estada prevista.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Brasileiros (país de língua oficial portuguesa) admitidos no ensino superior são DISPENSADOS de provar meios de subsistência.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se a instituição é oficialmente reconhecida (listas da DGES, art. 91.º n.º 5 da Lei 23/2007), fica dispensado de comprovar: pagamento de propinas, meios, seguro de saúde, seguro de viagem e a admissão.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Bolsistas (inclusive do Camões) são dispensados do comprovante de admissão e da prova de meios.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Menores: autorização de viagem dos pais com assinatura reconhecida (ou decisão judicial) e cópia da identidade dos pais.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "Dispensas para brasileiros (Acordo de Mobilidade CPLP)",
+          "itens": [
+            {
+              "texto": "Dispensados de apresentar: seguro e passagem de retorno ao Brasil.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios de subsistência podem ser substituídos por termo de responsabilidade com assinatura reconhecida, de cidadão português ou estrangeiro com residência em Portugal, garantindo alimentação, alojamento e custos de afastamento acompanhado da declaração de IRS do último ano e do extrato bancário dos últimos 3 meses de quem assina.",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Agendar e entregar no VFS",
+          "itens": [
+            {
+              "texto": "Agendar no site do VFS Global Portugal/Brasil (vfsglobal.com/portugal/brazil), com reconhecimento facial. Só o próprio requerente agenda; advogado não pode agendar, mas pode entregar com procuração.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atendimento é presencial em 10 cidades: São Paulo, Rio de Janeiro, Salvador, Brasília, Belo Horizonte, Belém, Fortaleza, Recife, Curitiba e Porto Alegre. Desde 17/04/2026 não se aceita pedido pelo correio.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Ensino superior com grau acadêmico (licenciatura, mestrado, doutorado) pode ir direto ao centro, sem agendamento, desde 20/07/2026.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Organizar os documentos na ordem exata da checklist, em folhas A4 brancas, só frente, sem grampos, clipes, post-its, capas ou pastas. Cada pedido num envelope próprio.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Chegar 15 minutos antes. Não é permitido celular nem eletrônicos dentro do VFS; acompanhante só para menor ou pessoa com necessidade especial.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Levar o passaporte original: ele fica retido durante toda a análise. Os outros documentos não são devolvidos: guarde cópias.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Faltou algum documento? Assinando um termo de compromisso, você tem 5 dias úteis para entregar o que faltou, sem reagendar.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se entregar com documento em falta, preencha a Declaração (última página da checklist): a falta pode levar à recusa, e o consulado pode pedir outros documentos.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Pagar as taxas",
+          "itens": [
+            {
+              "texto": "Visto de residência: R$ 819,00 = taxa consular R$ 667,33 + taxa de processamento R$ 151,67 (cotação de 01/09/2026), mais serviços opcionais do VFS.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento no dia com cartão de débito (Visa, Master, Elo) ou crédito, ou por depósito na conta do VFS (levar comprovante original). Não aceitam dinheiro nem transferência.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se o visto for recusado, as taxas não são devolvidas.",
+              "fonte": 6,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Acompanhar a decisão",
+          "itens": [
+            {
+              "texto": "Acompanhar no site do VFS (\"Acompanhe o seu pedido\") com data de nascimento e número de protocolo; SMS é opcional e pago.",
+              "fonte": 5,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Não há prazo garantido: o VFS informa que os prazos variam. Comunicações do consulado chegam pelo e-mail do campo 19 do formulário.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar em Portugal",
+          "itens": [
+            {
+              "texto": "O visto de residência permite entrar em Portugal; depois é preciso pedir a autorização de residência na AIMA dentro da validade do visto (em geral 4 meses).",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Na AIMA: agendar, comparecer com passaporte, visto e os mesmos documentos, e fazer a biometria. A fila costuma ser longa (veja a nota).",
+              "fonte": 7,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-cplp",
+      "pais": "PT",
+      "codigo": "CPLP",
+      "nome": "Regime CPLP (dispensas)",
+      "para_quem": "Cidadãos de países de língua portuguesa, como o Brasil.",
+      "disponivel": "incerto",
+      "motivo_sem_nota": "Não é um visto separado: pelas checklists oficiais, é um conjunto de dispensas (seguro, passagem de volta, meios por termo de responsabilidade) dentro de cada visto de residência. A nota é a do visto escolhido.",
+      "criterios": {},
+      "requisitos": [
+        {
+          "texto": "Desde out/2025 não dá mais para entrar como turista e pedir a residência CPLP em Portugal.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "É preciso pedir antes o visto de residência CPLP num consulado português; depois, a autorização na AIMA.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Requisitos exatos do visto CPLP (renda, finalidade) não confirmados em fonte oficial.",
+          "fonte": 1,
+          "status": "a conferir"
+        }
+      ],
+      "caminho": "Depois da autorização: residência permanente após 5 anos; nacionalidade após 7.",
+      "fontes": [
+        {
+          "titulo": "Visto CPLP e a nova Lei dos Estrangeiros (2026)",
+          "url": "https://www.rfvadvogados.com.br/visto-cplp-como-morar-legalmente-portugal-2026/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Imigração em Portugal: o que muda para os cidadãos da CPLP",
+          "url": "https://www.plataformamedia.com/2026/09/01/imigracao-em-portugal-o-que-muda-para-os-cidadaos-da-cplp/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Checklist oficial VFS: visto de residência para reformados e quem vive de rendimentos (09/07/2025)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/6-Residence-visa-for-the-establishment-of-residence-of-retired-people,-religious-people-and-people-who-live-off-their-income.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "cplp|l[ií]ngua portuguesa",
+      "passos": [
+        {
+          "titulo": "Como funciona na prática",
+          "itens": [
+            {
+              "texto": "Pelas checklists oficiais, o CPLP não é um formulário à parte: é um conjunto de dispensas dentro de cada visto de residência (D1, D4, D7, D8). Escolha o visto pelo motivo da mudança e aplique as dispensas.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Dispensas: seguro, passagem de retorno ao Brasil e prova de meios (trocada por termo de responsabilidade de residente em Portugal, com IRS e extrato de 3 meses de quem assina).",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Desde a Lei 61/2025, não dá mais para entrar como turista e pedir a residência CPLP em Portugal: o visto tem de ser pedido antes, no Brasil.",
+              "fonte": 3,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-procura",
+      "pais": "PT",
+      "codigo": "—",
+      "nome": "Procura de trabalho",
+      "para_quem": "Quem quer ir a Portugal procurar emprego.",
+      "disponivel": false,
+      "motivo_sem_nota": "Suspenso: desde 23/10/2025 os consulados não aceitam pedidos. O novo visto, só para trabalho altamente qualificado, ainda depende de regulamentação.",
+      "criterios": {},
+      "requisitos": [
+        {
+          "texto": "A Lei 61/2025 restringiu o visto a atividades altamente qualificadas.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Pedidos e agendamentos no formato antigo foram cancelados.",
+          "fonte": 1,
+          "status": "confirmado"
+        },
+        {
+          "texto": "A portaria que define \"competências técnicas especializadas\" ainda não foi publicada.",
+          "fonte": 2,
+          "status": "a conferir"
+        }
+      ],
+      "caminho": "Quando for regulamentado: entrar, procurar trabalho qualificado e pedir a residência.",
+      "fontes": [
+        {
+          "titulo": "Portal Diplomático: alteração do regime do visto para procura de trabalho",
+          "url": "https://portaldiplomatico.mne.gov.pt/comunicacao-e-media/comunciados-de-imprensa/alteracao-do-regime-respeitante-aos-pedidos-de-visto-para-procura-de-trabalho",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado de Portugal em Luanda: alteração do regime",
+          "url": "https://luanda.consuladoportugal.mne.gov.pt/pt/o-consulado/noticias/altera%C3%A7%C3%A3o-do-regime-respeitante-aos-pedidos-de-visto-para-procura-de-trabalho",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visto de procura de trabalho: o que mudou em 2026",
+          "url": "https://www.nacionalidadeportuguesa.com.br/servicos-portugal/assessoria-visto-busca-de-trabalho-em-portugal/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração (taxas e observações)",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "procura de trabalho|trabalho qualificado",
+      "passos": [
+        {
+          "titulo": "Situação atual",
+          "itens": [
+            {
+              "texto": "Não há como pedir: desde 23/10/2025 os consulados não aceitam pedidos deste visto. Acompanhe os alertas de notícias deste cartão.",
+              "fonte": 3,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-nomada",
+      "pais": "ES",
+      "codigo": "Teletrabajo",
+      "nome": "Nômade digital",
+      "para_quem": "Quem trabalha remoto para empresa de fora da Espanha, com formação ou experiência.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 2849,
+        "qualificacao": true,
+        "vinculo_remoto": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Renda de 200% do salário mínimo espanhol: ≈ €2.849/mês (as fontes variam entre €2.442 e €2.849 conforme o cálculo).",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Diploma de ensino superior ou 3 anos de experiência na área.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Empresa de fora da Espanha, com mais de 1 ano de atividade, e vínculo de pelo menos 3 meses.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Família: +75% do SMI pelo primeiro dependente e +25% por cada um a mais.",
+          "fonte": 1,
+          "status": "a conferir"
+        }
+      ],
+      "caminho": "Autorização renovável. Residência de longa duração após 5 anos; nacionalidade após 2 anos de residência legal.",
+      "fontes": [
+        {
+          "titulo": "Visado de nómada digital en España 2026 (Tramilex)",
+          "url": "https://tramilex.org/visado-de-nomada-digital-en-espana-2026/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Nuevos requisitos del visado de nómada digital 2026",
+          "url": "https://cohenyaguirre.es/nuevos-requisitos-visado-de-nomada-digital",
+          "tipo": "escritório"
+        }
+      ],
+      "palavras_noticias": "n[oó]mada|teletrabajo",
+      "passos": [
+        {
+          "titulo": "1. Escolher o caminho",
+          "itens": [
+            {
+              "texto": "Pode ser pedido como visto no consulado (no Brasil) ou, se você já estiver legalmente na Espanha, como autorização direto na Unidade de Grandes Empresas (UGE), online.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "A página oficial do consulado de São Paulo para este visto estava sem conteúdo quando conferida, e a do Ministério bloqueou o acesso: os passos abaixo vêm de escritórios.",
+              "fonte": 0,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Documentos",
+          "itens": [
+            {
+              "texto": "Passaporte válido e cópia completa.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Contrato ou declaração da empresa estrangeira (com mais de 1 ano de atividade) autorizando o trabalho remoto da Espanha, com vínculo de pelo menos 3 meses.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Diploma de ensino superior OU prova de 3 anos de experiência na área (diploma estrangeiro apostilado e traduzido).",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de renda de 200% do salário mínimo espanhol (≈ €2.849/mês), mais 75% pelo 1º familiar e 25% por cada outro.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de saúde, público ou privado, de empresa autorizada a operar na Espanha.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de antecedentes criminais dos últimos 2 a 5 anos, apostilada e traduzida.",
+              "fonte": 1,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Formulário e taxa (modelo 790 código 038 na UGE, ou taxa consular): confirme antes de pagar.",
+              "fonte": 1,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Depois da aprovação",
+          "itens": [
+            {
+              "texto": "Pedir a TIE na polícia com impressões digitais, em geral até 1 mês após entrar ou após a concessão.",
+              "fonte": 1,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-ajena",
+      "pais": "ES",
+      "codigo": "Cuenta ajena",
+      "nome": "Trabalho com contrato",
+      "para_quem": "Quem tem oferta de uma empresa espanhola, de preferência numa profissão em falta.",
+      "disponivel": true,
+      "criterios": {
+        "oferta_emprego": true,
+        "situacao_nacional_emprego": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Oferta de emprego e empregador em dia com a Seguridad Social e a Fazenda.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "A vaga precisa estar no Catálogo de Ocupaciones de Difícil Cobertura, ou a empresa precisa provar que não achou candidato local.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "O catálogo é revisto a cada trimestre; o do 4º trimestre de 2026 é curto (ex.: treinadores esportivos, pilotos da marinha mercante).",
+          "fonte": 1,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Autorização inicial renovável. Residência de longa duração após 5 anos; nacionalidade após 2 anos de residência legal.",
+      "fontes": [
+        {
+          "titulo": "Ministerio de Inclusión: autorización inicial de residencia y trabajo por cuenta ajena (Hoja 16)",
+          "url": "https://www.inclusion.gob.es/en/web/migraciones/w/autorizacion-inicial-de-residencia-temporal-y-trabajo-por-cuenta-ajena-hi-16-",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "BOE: Catálogo de Ocupaciones de Difícil Cobertura, 4º trimestre de 2026",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25347",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: como pedir cita de visto",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: visto de trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: tabela de taxas consulares (impressa em 16/12/2025)",
+          "url": "https://www.exteriores.gob.es/Consulados/SAOPAULO/es/ServiciosConsulares/Documents/Tasas%20Consulares.pdf",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "cuenta ajena|dif[ií]cil cobertura|contrataci[oó]n en origen|v[ií]as de entrada laboral",
+      "passos": [
+        {
+          "titulo": "1. O empregador começa na Espanha",
+          "itens": [
+            {
+              "texto": "Cada consulado atende uma região. Os passos abaixo são os do Consulado-Geral em São Paulo, que atende quem mora em SP, PR e MS. Se você mora em outro estado, confira o consulado da sua região (há também Rio, Brasília, Salvador e Porto Alegre).",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "A empresa espanhola pede a autorização inicial de residência e trabalho na Oficina de Extranjería. A vaga precisa estar no catálogo de profissões em falta, ou a empresa precisa provar que não achou candidato local.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "A empresa precisa estar inscrita e em dia com a Seguridad Social e com os impostos. Contrato parcial deve pagar pelo menos o salário mínimo de jornada integral, em cálculo anual.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Depois que o empregador for notificado da aprovação, você tem 1 mês para pedir o visto.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Pedir a cita (agendamento)",
+          "itens": [
+            {
+              "texto": "Enviar UM e-mail para cog.saopaulo.citasvis@maec.es com o assunto \"CITAS VISADOS\".",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Primeira linha do e-mail, sem acentos e separada por ponto e vírgula: NOME SOBRENOME;DATA DE NASCIMENTO (DDMMAAAA);CPF (só números);TCA (a página também usa TRA no exemplo: confirme)",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Anexos em PDF ou JPG, até 2 MB cada: comprovante de residência (SP, PR ou MS), foto sua segurando RG ou passaporte, e a autorização de residência e trabalho por conta alheia.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Um e-mail e um CPF por pedido. O consulado não responde dúvidas por e-mail; anexo ilegível = pedido arquivado sem resposta.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Você recebe credenciais e escolhe dia e hora no sistema de citas (citaconsular.es). Credenciais valem 2 meses; cancelar com 3 dias de antecedência (faltar sem avisar bloqueia o usuário).",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Documentos para entregar",
+          "itens": [
+            {
+              "texto": "Formulário de solicitação de visto nacional, preenchido em todos os campos e assinado.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Foto recente, colorida, tamanho carteira, fundo claro, de frente, sem óculos escuros e sem nada cobrindo o rosto.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Passaporte original + cópia da página com os dados: validade de mais de 1 ano a partir do pedido, pelo menos 2 páginas em branco, emitido há menos de 10 anos.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de residência na área do consulado (original e cópia).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Todo documento estrangeiro deve ser legalizado ou apostilado e traduzido para o espanhol (documentos em português podem dispensar tradução, conforme a página de citas).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Autorização inicial de residência e trabalho por conta alheia, original e cópia, assinada pelo empregador.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de antecedentes criminais da Polícia Federal (maiores de 18), APOSTILADA. Primeiro apostile o original, depois tire cópia simples do documento inteiro já apostilado. Certidão emitida pela internet precisa ter o número do passaporte e o RG ou CPF.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se morou fora do Brasil nos últimos 5 anos por mais de 6 meses: certidões de todos esses países, apostiladas, com tradução para o espanhol e cópias.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atestado médico assinado por médico com CRM legível, apostilado em cartório, com cópia (mesma ordem: apostilar, depois copiar).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de residência em SP, PR ou MS: conta de luz, água, gás, telefone fixo ou internet, contrato de aluguel ou título de eleitor. Declarações de terceiros não valem.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento da taxa do visto.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Valores das taxas consulares em reais: confira a tabela do consulado antes de pagar (a versão encontrada foi impressa em 16/12/2025).",
+              "fonte": 4,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Entregar e acompanhar",
+          "itens": [
+            {
+              "texto": "Entregar pessoalmente no Consulado: Rua Canadá, 424, Jardim América, São Paulo (CEP 01436-000).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Você recebe o \"resguardo\" (comprovante) com código para acompanhar em sutramiteconsular.maec.es.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "O consulado pode pedir documentos a mais ou chamar para entrevista.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Prazo: decisão em até 1 mês a partir da entrega. Retirada de segunda a sexta, das 12h às 13h, sem cita.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Retirar o visto pessoalmente com o resguardo. Se for recusado: recurso de reposição ao consulado em 1 mês, ou recurso ao TSJ de Madri em 2 meses.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar na Espanha",
+          "itens": [
+            {
+              "texto": "O empregador deve dar sua alta na Seguridad Social em até 3 dias após a sua entrada, antes de você começar a trabalhar.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Autorização de mais de 6 meses: pedir a TIE em até 1 mês após a alta na Seguridad Social.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Validade do visto: até 180 dias se a autorização for de 6 meses ou menos; 365 dias se for maior.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-nolucrativa",
+      "pais": "ES",
+      "codigo": "No lucrativa",
+      "nome": "Residência sem trabalhar",
+      "para_quem": "Quem tem poupança ou renda alta e não vai trabalhar na Espanha.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 2400,
+        "reserva_propria": true,
+        "trabalho": "nao",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "Meios de 400% do IPREM: ≈ €2.400/mês (€28.800/ano), em renda ou em poupança.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "+100% do IPREM (≈ €600/mês) por familiar.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Não permite trabalhar na Espanha.",
+          "fonte": 1,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Seguro de saúde sem carência nem coparticipação; morar mais de 183 dias por ano na Espanha.",
+          "fonte": 1,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Autorização de 1 ano, renovável. Residência de longa duração após 5 anos; nacionalidade após 2 anos de residência legal.",
+      "fontes": [
+        {
+          "titulo": "Residencia no lucrativa en España 2026",
+          "url": "https://cohenyaguirre.es/residencia-no-lucrativa-en-espana-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Residencia no lucrativa: ingresos y RD 1155/2024",
+          "url": "https://legia.es/guias/residencia-no-lucrativa-requisitos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: como pedir cita de visto",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: visto de residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "no lucrativa|jubilad|rentista",
+      "passos": [
+        {
+          "titulo": "1. Antes de começar",
+          "itens": [
+            {
+              "texto": "Cada consulado atende uma região. Os passos abaixo são os do Consulado-Geral em São Paulo, que atende quem mora em SP, PR e MS. Se você mora em outro estado, confira o consulado da sua região (há também Rio, Brasília, Salvador e Porto Alegre).",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Este visto exige uma autorização inicial de residência, que é pedida junto com o visto e decidida em Madri.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Pedir a cita (agendamento)",
+          "itens": [
+            {
+              "texto": "Enviar e-mail para cog.saopaulo.vis@maec.es com: nome e sobrenomes, CPF, número do passaporte, e-mail, telefone, data de nascimento e tipo de visto.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Anexar: comprovante de residência na área do consulado, foto segurando o passaporte, certidão de antecedentes criminais e atestado médico, apostilados e traduzidos (português dispensa tradução).",
+              "fonte": 2,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Documentos para entregar",
+          "itens": [
+            {
+              "texto": "Formulário de solicitação de visto nacional, preenchido em todos os campos e assinado.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Foto recente, colorida, tamanho carteira, fundo claro, de frente, sem óculos escuros e sem nada cobrindo o rosto.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Passaporte original + cópia da página com os dados: validade de mais de 1 ano a partir do pedido, pelo menos 2 páginas em branco, emitido há menos de 10 anos.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de residência na área do consulado (original e cópia).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Todo documento estrangeiro deve ser legalizado ou apostilado e traduzido para o espanhol (documentos em português podem dispensar tradução, conforme a página de citas).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário EX-01 (autorização de residência não lucrativa), preenchido e assinado.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios econômicos para o 1º ano ou prova de renda periódica: 400% do IPREM por mês (≈ €2.400) para o titular e +100% (≈ €600) por familiar.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de saúde, público ou privado, de empresa autorizada na Espanha, cobrindo todos os riscos do sistema público.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de antecedentes criminais dos países onde morou nos últimos 5 anos (maiores de idade), apostilada.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atestado médico (Regulamento Sanitário Internacional de 2005).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Taxa da autorização: modelo 790, código 052, epígrafe 2.1, preenchido e assinado em 2 vias (pode ser pago online; anexar o comprovante).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Familiares: os mesmos documentos e certidões de nascimento, casamento ou união.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Valores das taxas consulares em reais: confira a tabela do consulado antes de pagar (a versão encontrada foi impressa em 16/12/2025).",
+              "fonte": 4,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Entregar e acompanhar",
+          "itens": [
+            {
+              "texto": "Entregar pessoalmente no Consulado: Rua Canadá, 424, Jardim América, São Paulo (CEP 01436-000).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Você recebe o \"resguardo\" (comprovante) com código para acompanhar em sutramiteconsular.maec.es.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "O consulado pode pedir documentos a mais ou chamar para entrevista.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Prazo: o visto é decidido em até 1 mês depois que Madri aprova a autorização de residência (essa etapa costuma levar cerca de 3 meses).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Retirar o visto pessoalmente com o resguardo. Se for recusado: recurso de reposição ao consulado em 1 mês, ou recurso ao TSJ de Madri em 2 meses.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar na Espanha",
+          "itens": [
+            {
+              "texto": "O visto vale 365 dias. Pedir a TIE em até 1 mês após a entrada, na Oficina de Extranjeros ou na polícia.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Não pode trabalhar. Para renovar, é preciso ter morado mais de 183 dias por ano na Espanha.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-estudios",
+      "pais": "ES",
+      "codigo": "Estudios",
+      "nome": "Estudo",
+      "para_quem": "Quem foi aceito num curso superior, mestrado ou FP na Espanha.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 600,
+        "matricula": true,
+        "custo_estudos": true,
+        "trabalho": "limitado",
+        "conta_cidadania": false
+      },
+      "requisitos": [
+        {
+          "texto": "Matrícula num curso reconhecido e meios de ≈ €600/mês (100% do IPREM).",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Pode trabalhar até 30 h por semana (as fontes divergem: talvez só no ensino superior).",
+          "fonte": 0,
+          "status": "a conferir"
+        },
+        {
+          "texto": "Ao terminar: permissão de 12 meses para procurar emprego ou passar direto para residência e trabalho.",
+          "fonte": 1,
+          "status": "confirmado"
+        },
+        {
+          "texto": "O tempo como estudante NÃO conta para os 2 anos da nacionalidade.",
+          "fonte": 2,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Estudo → 12 meses de busca de emprego → residência e trabalho, sem sair da Espanha.",
+      "fontes": [
+        {
+          "titulo": "Cambios en el visado de estudiante 2026: RD 1155/2024",
+          "url": "https://www.interlink-agency.com/es/guides/spain-student-visa-changes-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Visado de estudios en España para brasileños",
+          "url": "https://globaliumextranjeria.com/blog/visado-estudios-espana-brasilenos",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Nacionalidad española para brasileños: guía 2026",
+          "url": "https://tramitia.es/blog/nacionalidad-espanola-para-brasilenos/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: como pedir cita de visto",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em São Paulo: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "estudiantes? extranjer|estancia por estudios|visado de estudi",
+      "passos": [
+        {
+          "titulo": "1. Antes de começar",
+          "itens": [
+            {
+              "texto": "Cada consulado atende uma região. Os passos abaixo são os do Consulado-Geral em São Paulo, que atende quem mora em SP, PR e MS. Se você mora em outro estado, confira o consulado da sua região (há também Rio, Brasília, Salvador e Porto Alegre).",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pedir com 2 meses de antecedência do início do curso (salvo motivo justificado). Estudos de até 90 dias não precisam deste visto. Doutorado segue outra via (visto de investigador).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "O curso precisa ser em tempo integral, com no mínimo 20 horas de aula presencial por semana, e a carta deve trazer datas, valor, calendário e horários.",
+              "fonte": 4,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Pedir a cita (agendamento)",
+          "itens": [
+            {
+              "texto": "Enviar UM e-mail para cog.saopaulo.citasvis@maec.es com o assunto \"CITAS VISADOS\".",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Primeira linha do e-mail, sem acentos e separada por ponto e vírgula: NOME SOBRENOME;DATA DE NASCIMENTO (DDMMAAAA);CPF (só números);EST",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Anexos em PDF ou JPG, até 2 MB cada: comprovante de residência (SP, PR ou MS), foto sua segurando RG ou passaporte, e a carta de aceite assinada eletronicamente, em espanhol ou outra língua oficial da Espanha.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Um e-mail e um CPF por pedido. O consulado não responde dúvidas por e-mail; anexo ilegível = pedido arquivado sem resposta.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Você recebe credenciais e escolhe dia e hora no sistema de citas (citaconsular.es). Credenciais valem 2 meses; cancelar com 3 dias de antecedência (faltar sem avisar bloqueia o usuário).",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Documentos para entregar",
+          "itens": [
+            {
+              "texto": "Formulário de solicitação de visto nacional, preenchido em todos os campos e assinado.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Foto recente, colorida, tamanho carteira, fundo claro, de frente, sem óculos escuros e sem nada cobrindo o rosto.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Passaporte original + cópia da página com os dados: validade de mais de 1 ano a partir do pedido, pelo menos 2 páginas em branco, emitido há menos de 10 anos.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de residência na área do consulado (original e cópia).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Todo documento estrangeiro deve ser legalizado ou apostilado e traduzido para o espanhol (documentos em português podem dispensar tradução, conforme a página de citas).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Comprovante de admissão e de matrícula paga num centro autorizado (original e cópia).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Meios econômicos (original e cópia): 100% do IPREM por mês (≈ €600), +75% do IPREM para o 1º familiar e +50% para cada outro. O valor cai se a hospedagem já estiver paga para toda a estada.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Seguro de saúde público ou privado, de empresa autorizada a operar na Espanha, com cobertura parecida com a do sistema público, válido para toda a estada.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Se a estada passar de 180 dias: certidão de antecedentes criminais dos países onde morou nos últimos 5 anos (maiores de idade), apostilada.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Atestado médico de que não tem doença grave para a saúde pública (Regulamento Sanitário Internacional de 2005), original e cópia.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Menor de idade: documento dos pais, prova de parentesco e, se não estiver sob a guarda deles, autorização de ambos indicando instituição, período e atividade.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Familiares que vão junto: os mesmos documentos básicos e certidões de casamento, união ou nascimento.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Pagamento da taxa do visto.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Valores das taxas consulares em reais: confira a tabela do consulado antes de pagar (a versão encontrada foi impressa em 16/12/2025).",
+              "fonte": 4,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "4. Entregar e acompanhar",
+          "itens": [
+            {
+              "texto": "Entregar pessoalmente no Consulado: Rua Canadá, 424, Jardim América, São Paulo (CEP 01436-000).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Você recebe o \"resguardo\" (comprovante) com código para acompanhar em sutramiteconsular.maec.es.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "O consulado pode pedir documentos a mais ou chamar para entrevista.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Prazo: aprovada a autorização de estada por estudos, o visto sai em até 1 mês (o pedido de visto já inclui o pedido de autorização).",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Retirar o visto pessoalmente com o resguardo. Se for recusado: recurso de reposição ao consulado em 1 mês, ou recurso ao TSJ de Madri em 2 meses.",
+              "fonte": 4,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "5. Ao chegar na Espanha",
+          "itens": [
+            {
+              "texto": "Estada de até 180 dias: o visto vale para todo o período e não precisa de TIE.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Estada de mais de 180 dias: o visto vale até 365 dias e você deve pedir a TIE (cartão de estrangeiro) em até 1 mês após entrar, na delegacia de polícia da província.",
+              "fonte": 4,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Empadronamiento (registro no município): não consta na página do consulado, mas costuma ser pedido em outros trâmites. Confirme na prefeitura onde for morar.",
+              "fonte": 4,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-estudios-turista",
+      "pais": "ES",
+      "codigo": "Estudios (desde España)",
+      "nome": "Estudo entrando como turista",
+      "para_quem": "Quem entra na Espanha como turista (brasileiro não precisa de visto por até 90 dias) e pede a estadia por estudos já lá dentro.",
+      "disponivel": true,
+      "criterios": {
+        "renda_mensal_eur": 600,
+        "matricula": true,
+        "custo_estudos": true,
+        "trabalho": "limitado",
+        "conta_cidadania": false,
+        "pedido_no_pais": true,
+        "prazo_apertado": true
+      },
+      "requisitos": [
+        {
+          "texto": "Estar em situação regular (turista dentro dos 90 dias) e ser maior de idade.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Pedir pelo menos 2 meses antes de vencer a estadia legal: na prática, nos primeiros ~30 dias como turista. Fora do prazo, o pedido é recusado sem análise.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Só para alguns cursos: ensino superior, especialização em saúde ou certificado profissional. Para outros, o caminho é o visto no consulado.",
+          "fonte": 1,
+          "status": "a conferir"
+        },
+        {
+          "texto": "Pedido na Oficina de Extranjería da província ou online (plataforma Mercurio, com certificado digital), pelo menos 2 meses antes do início do curso.",
+          "fonte": 2,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Mesmos requisitos do visto de estudos: matrícula em tempo integral, ≈ €600/mês (100% do IPREM), seguro de saúde e antecedentes criminais se ficar mais de 6 meses.",
+          "fonte": 2,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Igual ao visto de estudos: estudo → 12 meses de busca de emprego → residência e trabalho. O tempo como estudante não conta para a nacionalidade.",
+      "fontes": [
+        {
+          "titulo": "Estancia por estudios en España 2026: requisitos y trabajo",
+          "url": "https://espanaabogados.com/autorizacion-de-estancia-por-estudios-en-espana/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Estudiar en España siendo extranjero 2026: guía completa",
+          "url": "https://espanaabogados.com/estudiar-en-espana-siendo-extranjero/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Solicitar estancia por estudios en España: guía completa 2026",
+          "url": "https://www.torrijosabogados.com/estancia-por-estudios-espana-guia-completa/",
+          "tipo": "escritório"
+        }
+      ],
+      "palavras_noticias": "estancia por estudios|estudiantes? extranjer|turista",
+      "passos": [
+        {
+          "titulo": "1. Antes de viajar",
+          "itens": [
+            {
+              "texto": "Confirme que o seu curso está entre os aceitos para pedir de dentro da Espanha (ensino superior, especialização em saúde ou certificado profissional). Se não estiver, use o visto de estudos no consulado.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Leve tudo pronto do Brasil: carta de admissão e matrícula, prova de meios (≈ €600/mês), seguro de saúde, antecedentes criminais apostilados (se o curso passar de 6 meses) e atestado médico, apostilados e traduzidos quando necessário.",
+              "fonte": 2,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Brasileiro entra como turista sem visto por até 90 dias. Guarde o comprovante da data de entrada (carimbo ou registro).",
+              "fonte": 2,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Pedir dentro do prazo",
+          "itens": [
+            {
+              "texto": "Protocolar o pedido pelo menos 2 meses antes de vencer a estada legal: para quem entrou como turista, na prática nos primeiros ~30 dias. Fora do prazo o pedido é recusado sem análise.",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Também é preciso pedir pelo menos 2 meses antes do início do curso.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Onde: na Oficina de Extranjería da província ou online pela plataforma Mercurio, com certificado digital.",
+              "fonte": 2,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Formulário oficial e taxa (modelo 790): confirme o formulário e o código da taxa na Oficina de Extranjería antes de protocolar.",
+              "fonte": 2,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Depois da aprovação",
+          "itens": [
+            {
+              "texto": "Pedir a TIE (cartão de estrangeiro) com impressões digitais na polícia, em geral até 1 mês após a concessão.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Pode trabalhar até 30 h por semana, compatível com os estudos.",
+              "fonte": 0,
+              "status": "confirmado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-d4-turista",
+      "pais": "PT",
+      "codigo": "Art. 91",
+      "nome": "Estudo entrando como turista",
+      "para_quem": "Quem queria entrar em Portugal como turista e pedir a residência de estudante já lá dentro.",
+      "disponivel": false,
+      "motivo_sem_nota": "Fechado: a Lei 62/2026 (set/2026) revogou a regra do art. 91 que permitia isso. Agora é preciso o visto D4 no consulado.",
+      "criterios": {},
+      "requisitos": [
+        {
+          "texto": "Desde 11/09/2026, o n.º 4 do art. 91 da Lei de Estrangeiros foi revogado; estudante precisa entrar com visto de residência.",
+          "fonte": 0,
+          "status": "a conferir"
+        }
+      ],
+      "caminho": "Usar o visto D4 (estudo) pedido no consulado antes de viajar.",
+      "fontes": [
+        {
+          "titulo": "Artigo 91 Portugal: residência de estudante em 2026",
+          "url": "https://agenciavalevisto.com.br/blog/residencia-estudante-portugal-regra-de-30-dias-em-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Visto D4 Portugal 2026: requisitos, documentos e prazos",
+          "url": "https://www.cidadaniaevisto.com.br/blog/visto-d4-portugal-2026-requisitos",
+          "tipo": "escritório"
+        }
+      ],
+      "palavras_noticias": "artigo 91|estudante",
+      "passos": [
+        {
+          "titulo": "Situação atual",
+          "itens": [
+            {
+              "texto": "Fechado pela Lei 62/2026. O caminho é o visto D4 pedido no Brasil (veja o cartão do D4).",
+              "fonte": 1,
+              "status": "a conferir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-arraigo",
+      "pais": "ES",
+      "codigo": "Arraigo",
+      "nome": "Arraigo (regularização)",
+      "para_quem": "Quem já mora na Espanha há 2 anos, mesmo sem documentos.",
+      "disponivel": true,
+      "criterios": {
+        "pre_requisito_anos": 2,
+        "contrato_local": true,
+        "risco_politico": true,
+        "trabalho": "livre",
+        "conta_cidadania": true
+      },
+      "requisitos": [
+        {
+          "texto": "2 anos de permanência contínua na Espanha (antes eram 3).",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Sociolaboral: contrato(s) de pelo menos 20 h/semana com salário mínimo ou do convênio.",
+          "fonte": 0,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Há outras modalidades (socioformativo, social, familiar, segunda oportunidade).",
+          "fonte": 1,
+          "status": "confirmado"
+        },
+        {
+          "texto": "Risco político: o PP quer tornar o arraigo \"excepcional\" e o Vox quer acabar com ele.",
+          "fonte": 2,
+          "status": "confirmado"
+        }
+      ],
+      "caminho": "Autorização de 1 ano, renovável. Viver sem documentos nos 2 anos anteriores tem riscos legais (expulsão).",
+      "fontes": [
+        {
+          "titulo": "Arraigo sociolaboral (RD 1155/2024): requisitos 2026",
+          "url": "https://www.gestolab.com/blog/arraigo-sociolaboral-rd-1155-2024-requisitos-contrato-guia-2026",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Arraigo en España 2026: las cinco vías del nuevo Reglamento",
+          "url": "https://www.extranjeriapalma.com/blog/arraigo-espana-2026-modalidades/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Menos vías para conseguir los papeles: los planes migratorios de PP y Vox (Público)",
+          "url": "https://www.publico.es/sociedad/migracion/vias-conseguir-papeles-expulsiones-planes-migratorios-pp-vox.html",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Ministerio de Inclusión: Hoja 29, arraigo sociolaboral",
+          "url": "https://www.inclusion.gob.es/en/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.",
+          "tipo": "oficial"
+        }
+      ],
+      "palavras_noticias": "arraigo|regularizaci",
+      "passos": [
+        {
+          "titulo": "1. Antes de pedir",
+          "itens": [
+            {
+              "texto": "Comprovar 2 anos de permanência contínua na Espanha (o tempo como solicitante de proteção internacional não conta).",
+              "fonte": 0,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Juntar provas da permanência: empadronamiento (registro no município), consultas médicas, contratos, recibos; o registro no padrón é a prova mais usada.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Não ter antecedentes criminais e não ter proibição de entrada.",
+              "fonte": 3,
+              "status": "confirmado"
+            }
+          ]
+        },
+        {
+          "titulo": "2. Documentos (arraigo sociolaboral)",
+          "itens": [
+            {
+              "texto": "Formulário EX-10.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Cópia do passaporte completo, válido.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Prova da permanência contínua de pelo menos 2 anos.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Certidão de antecedentes criminais dos países onde morou nos últimos 5 anos, apostilada e traduzida.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Contrato(s) de trabalho que somem pelo menos 20 h por semana, com salário mínimo ou do convênio.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Empregador(es) em dia com impostos e Seguridad Social.",
+              "fonte": 3,
+              "status": "confirmado"
+            },
+            {
+              "texto": "Taxa modelo 790 código 052 (valor: confirmar na Oficina de Extranjería).",
+              "fonte": 3,
+              "status": "a conferir"
+            }
+          ]
+        },
+        {
+          "titulo": "3. Pedir e depois",
+          "itens": [
+            {
+              "texto": "Protocolar na Oficina de Extranjería da província ou online (Mercurio, com certificado digital).",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Aprovado: autorização de 1 ano, alta na Seguridad Social e pedido da TIE em até 1 mês.",
+              "fonte": 0,
+              "status": "a conferir"
+            },
+            {
+              "texto": "Atenção: viver sem documentos durante os 2 anos tem risco de expulsão, e o novo governo propõe restringir o arraigo.",
+              "fonte": 0,
+              "status": "confirmado"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "documentos": [
+    {
+      "id": "passaporte",
+      "nome": "Passaporte",
+      "categoria": "Identidade",
+      "para_que": "Documento principal de todo pedido; fica retido durante a análise do visto português.",
+      "onde": "Polícia Federal (pedido online no gov.br, atendimento presencial num posto da PF).",
+      "como": [
+        "Preencher o formulário de passaporte no gov.br.",
+        "Gerar e pagar a GRU (boleto, cartão ou PIX) e esperar a compensação (cerca de 48 h).",
+        "Agendar e comparecer à PF levando os documentos da lista oficial do gov.br (a lista muda conforme o caso).",
+        "Retirar o passaporte (em geral 6 a 10 dias úteis após o atendimento)."
+      ],
+      "validade": "Portugal: válido pelo menos 3 meses além do fim da estada. Espanha: válido por mais de 1 ano a partir do pedido, com 2 páginas em branco e emitido há menos de 10 anos.",
+      "apostila": "Não precisa.",
+      "traducao": "Não precisa.",
+      "custo": "R$ 257,25 (taxa comum em 2026; a PF pediu reajuste, confira antes de pagar).",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "gov.br: obter passaporte comum",
+          "url": "https://www.gov.br/pt-br/servicos/obter-passaporte-comum-para-brasileiro",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Quanto custa tirar passaporte em 2026 (R$ 257,25)",
+          "url": "https://catracalivre.com.br/noticias/quanto-custa-tirar-passaporte-brasileiro-em-2026/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": "Se o seu passaporte vence em menos de 2 anos, renove antes: a Espanha exige mais de 1 ano de validade e foi emitido há menos de 10 anos."
+    },
+    {
+      "id": "antecedentes-pf",
+      "nome": "Certidão de antecedentes criminais (Polícia Federal)",
+      "categoria": "Antecedentes",
+      "para_que": "Prova de que você não tem condenações. Exigida em todos os vistos de residência.",
+      "onde": "Polícia Federal, online e gratuita no gov.br.",
+      "como": [
+        "Emitir no gov.br com seus dados (CPF, nome dos pais, data de nascimento).",
+        "Para a Espanha (consulado de SP): a certidão tirada pela internet precisa conter o número do passaporte e o RG ou CPF.",
+        "Apostilar em cartório (veja \"Apostila de Haia\").",
+        "Para a Espanha: apostile primeiro o original e só depois tire cópia simples do documento inteiro já apostilado."
+      ],
+      "validade": "Portugal: a checklist diz 90 dias, mas a página do VFS pede emitida nos últimos 30 dias; tire o mais perto possível da entrega. Espanha: maiores de 18 (trabalho) ou maiores de idade penal; nos estudos, só se a estada passar de 180 dias.",
+      "apostila": "Sim, sempre.",
+      "traducao": "Não precisa para Portugal. Espanha: o consulado de SP dispensa tradução de documentos em português nos pedidos que conferimos.",
+      "custo": "Certidão gratuita; apostila paga no cartório.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "gov.br: emitir certidão de antecedentes criminais (Polícia Federal)",
+          "url": "https://www.gov.br/pt-br/servicos/emitir-certidao-de-antecedentes-criminais",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: nómadas digitais (D8)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "antecedentes-exterior",
+      "nome": "Antecedentes criminais de outros países",
+      "categoria": "Antecedentes",
+      "para_que": "Só se você morou fora do Brasil recentemente.",
+      "onde": "Autoridade policial ou judicial de cada país onde morou.",
+      "como": [
+        "Portugal: certidão de cada país onde morou no último ano.",
+        "Espanha: certidão de cada país ou estado onde morou mais de 6 meses nos últimos 5 anos.",
+        "Apostilar no país de origem (ou legalizar, se o país não for da Convenção da Apostila).",
+        "Espanha: entregar original apostilado, cópia do original, tradução para o espanhol e cópia da tradução."
+      ],
+      "validade": "Siga a mesma regra de validade da certidão brasileira.",
+      "apostila": "Sim (Apostila da Haia ou legalização).",
+      "traducao": "Espanha: tradução para o espanhol obrigatória se não estiver em espanhol ou português.",
+      "custo": "Varia por país.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: estudo e investigação (D4)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "apostila",
+      "nome": "Apostila de Haia",
+      "categoria": "Formalidades",
+      "para_que": "Selo que torna um documento brasileiro válido em Portugal e na Espanha (os dois aceitam a Convenção da Apostila desde 2016).",
+      "onde": "Cartórios (tabelionatos) autorizados pelo CNJ; a lista está no site do CNJ.",
+      "como": [
+        "Separar os originais que precisam de apostila: antecedentes, atestado médico (Espanha), certidões de nascimento ou casamento, diplomas e históricos.",
+        "Levar ao cartório autorizado. Pergunte antes se o cartório precisa reconhecer alguma assinatura do documento.",
+        "Cada documento recebe uma apostila própria (e paga a própria taxa).",
+        "Na Espanha, a ordem importa: apostilar o original e depois fazer a cópia do documento já apostilado."
+      ],
+      "validade": "Não vence por si, mas o documento apostilado tem a validade dele (ex.: antecedentes).",
+      "apostila": "É a própria apostila.",
+      "traducao": "—",
+      "custo": "Varia por estado e por documento. Ex.: São Paulo, 2026: R$ 164,98 por documento.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "CNJ: Apostila da Haia",
+          "url": "https://www.cnj.jus.br/poder-judiciario/relacoes-internacionais/apostila-da-haia/",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "CNJ: perguntas frequentes sobre apostila",
+          "url": "https://www.cnj.jus.br/perguntas-frequentes-5/",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Apostilamento de documentos (tabela SP 2026: R$ 164,98)",
+          "url": "https://portaldori.com.br/tag/legalizacao-de-documento/",
+          "tipo": "imprensa"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "traducao",
+      "nome": "Tradução para o espanhol",
+      "categoria": "Formalidades",
+      "para_que": "Para documentos que não estejam em espanhol, nos pedidos à Espanha.",
+      "onde": "Tradutor (o consulado pede \"tradução correspondente\"; a exigência de tradução juramentada não está clara na página).",
+      "como": [
+        "Antes de traduzir, confira na página do seu visto se documentos em português estão dispensados (o consulado de SP dispensa em parte dos pedidos).",
+        "Traduzir o documento já apostilado, inclusive a apostila.",
+        "Entregar tradução e cópia da tradução junto com o original."
+      ],
+      "validade": "—",
+      "apostila": "—",
+      "traducao": "Obrigatória para documentos em outras línguas; para português, confira caso a caso.",
+      "custo": "Varia por tradutor e por página.",
+      "vistos": [
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Consulado da Espanha em SP: como pedir cita",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "a conferir",
+      "obs": null
+    },
+    {
+      "id": "fotos",
+      "nome": "Fotos",
+      "categoria": "Identidade",
+      "para_que": "Para o formulário de visto.",
+      "onde": "Qualquer estúdio de foto (o VFS também tira no dia).",
+      "como": [
+        "Portugal: 2 fotos 3x4 iguais, atuais, fundo branco, boa resolução, rosto descoberto (sem chapéu, boné, cabelo ou brincos cobrindo); 1 colada no formulário.",
+        "Espanha: foto recente, colorida, tamanho carteira, fundo claro, de frente, sem óculos escuros, sem nada cobrindo o rosto."
+      ],
+      "validade": "Recentes.",
+      "apostila": "—",
+      "traducao": "—",
+      "custo": "Valor do estúdio.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "formulario",
+      "nome": "Formulário de pedido de visto nacional",
+      "categoria": "Formulários e taxas",
+      "para_que": "O pedido em si.",
+      "onde": "Portugal: formulário do VFS/MNE. Espanha: formulário de visto nacional do consulado.",
+      "como": [
+        "Preencher todos os campos (digitado ou à mão, com caneta preta).",
+        "Assinar igual ao passaporte (Portugal: campo \"Assinatura\" da última página).",
+        "Portugal: o e-mail do campo 19 recebe todas as notificações do consulado."
+      ],
+      "validade": "—",
+      "apostila": "—",
+      "traducao": "—",
+      "custo": "Gratuito.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "formularios-es",
+      "nome": "Formulários EX da Espanha",
+      "categoria": "Formulários e taxas",
+      "para_que": "Pedidos de autorização de residência que acompanham alguns vistos ou são feitos já na Espanha.",
+      "onde": "Site do Ministerio de Inclusión (formulários oficiais).",
+      "como": [
+        "Residência não lucrativa: formulário EX-01, preenchido e assinado.",
+        "Arraigo sociolaboral: formulário EX-10.",
+        "Estudo pedido de dentro da Espanha e nômade digital pela UGE: confirme o formulário na Oficina de Extranjería."
+      ],
+      "validade": "—",
+      "apostila": "—",
+      "traducao": "—",
+      "custo": "Gratuito.",
+      "vistos": [
+        "es-nolucrativa",
+        "es-arraigo",
+        "es-estudios-turista",
+        "es-nomada"
+      ],
+      "fontes": [
+        {
+          "titulo": "Consulado da Espanha em SP: residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Ministerio de Inclusión: Hoja 29, arraigo sociolaboral",
+          "url": "https://www.inclusion.gob.es/en/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "checklist-vfs",
+      "nome": "Checklist, termo de ciência e declaração do VFS",
+      "categoria": "Formulários e taxas",
+      "para_que": "Papéis do próprio VFS para Portugal.",
+      "onde": "Site do VFS Global Portugal/Brasil (página do seu tipo de visto).",
+      "como": [
+        "Imprimir a checklist do seu visto em 2 vias, com cabeçalho preenchido (nome, e-mail, telefone, motivo da viagem).",
+        "Assinar o Termo de ciência e anuência.",
+        "Se faltar algum documento: preencher a Declaração (última página da checklist)."
+      ],
+      "validade": "—",
+      "apostila": "—",
+      "traducao": "—",
+      "custo": "Gratuito.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8"
+      ],
+      "fontes": [
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "seguro",
+      "nome": "Seguro de saúde / viagem ou PB4",
+      "categoria": "Saúde",
+      "para_que": "Cobertura médica durante a estada.",
+      "onde": "Portugal: seguradora OU Certificado PB4 do Ministério da Saúde (gov.br). Espanha: seguradora autorizada a operar na Espanha.",
+      "como": [
+        "Portugal: seguro que cubra despesas médicas, urgência e repatriamento, OU o PB4 (acordo Brasil-Portugal), válido até o fim do visto.",
+        "Brasileiros (CPLP) podem ser dispensados do seguro nos vistos de residência portugueses.",
+        "D4: seguro de saúde cobrindo toda a estada (dispensado se a instituição for oficialmente reconhecida).",
+        "Espanha, estudos: cobertura parecida com a do sistema público, por toda a estada.",
+        "Espanha, residência não lucrativa: cobrir todos os riscos do sistema público (sem carências nem coparticipação)."
+      ],
+      "validade": "Até o fim do visto (Portugal) ou por toda a estada (Espanha).",
+      "apostila": "Não.",
+      "traducao": "Apólice em espanhol ou com versão em espanhol facilita (Espanha).",
+      "custo": "Seguro: preço da seguradora. PB4: pedido no gov.br.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "gov.br: Certificado de Direito à Assistência Médica (PB4)",
+          "url": "https://www.gov.br/pt-br/servicos/obter-certificado-de-direito-a-assistencia-medica",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: estudo e investigação (D4)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "atestado-medico",
+      "nome": "Atestado médico",
+      "categoria": "Saúde",
+      "para_que": "Declara que você não tem doença com repercussão grave para a saúde pública (Regulamento Sanitário Internacional de 2005).",
+      "onde": "Qualquer médico com CRM.",
+      "como": [
+        "Pedir ao médico o atestado no texto exigido (o consulado de SP disponibiliza um modelo).",
+        "CRM e assinatura legíveis.",
+        "Apostilar em cartório; depois tirar cópia do documento apostilado."
+      ],
+      "validade": "Recente (o consulado não fixa prazo nas páginas lidas).",
+      "apostila": "Sim.",
+      "traducao": "Não precisa se estiver em português (conforme a página de citas).",
+      "custo": "Consulta médica + apostila.",
+      "vistos": [
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-estudios-turista"
+      ],
+      "fontes": [
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: como pedir cita",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "residencia-brasil",
+      "nome": "Comprovante de residência no Brasil",
+      "categoria": "Identidade",
+      "para_que": "Prova que você mora na área atendida pelo consulado espanhol (SP, PR ou MS para o de São Paulo).",
+      "onde": "Suas contas ou contratos.",
+      "como": [
+        "Conta de luz, água, gás, telefone fixo ou internet, contrato de aluguel ou título de eleitor, original e cópia.",
+        "Declarações de terceiros não são aceitas.",
+        "Também vai como anexo no e-mail de pedido de cita."
+      ],
+      "validade": "Recente.",
+      "apostila": "Não.",
+      "traducao": "Não.",
+      "custo": "Gratuito.",
+      "vistos": [
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada"
+      ],
+      "fontes": [
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: como pedir cita",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "meios",
+      "nome": "Comprovantes de meios de subsistência",
+      "categoria": "Dinheiro",
+      "para_que": "Mostram que você consegue se manter.",
+      "onde": "Seu banco, sua empresa, seu contador, a Receita Federal.",
+      "como": [
+        "Extratos bancários recentes (em geral dos últimos 3 meses), com saldo ou entradas compatíveis com o valor exigido.",
+        "D7 (Portugal): 12 meses de meios, referência de 1 salário mínimo por mês (€920 em 2026); aposentadoria ou rendimentos (aluguéis, aplicações, direitos autorais) e prova de que estarão disponíveis em Portugal.",
+        "D8 (Portugal): renda média dos últimos 3 meses de pelo menos €3.680/mês.",
+        "Estudos (Espanha): 100% do IPREM por mês (≈ €600); não lucrativa: 400% (≈ €2.400) + 100% por familiar.",
+        "Nômade digital (Espanha): ≈ €2.849/mês.",
+        "D1 e D4 (brasileiros no ensino superior): o contrato de trabalho ou a dispensa substituem esta prova."
+      ],
+      "validade": "Recentes.",
+      "apostila": "Documentos de banco em geral não; confirme se o consulado pedir.",
+      "traducao": "Espanha: tradução se não estiver em espanhol ou português (a conferir).",
+      "custo": "Gratuito.",
+      "vistos": [
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-nomada",
+        "es-estudios-turista"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: reformados e rendimentos (D7)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/6-Residence-visa-for-the-establishment-of-residence-of-retired-people,-religious-people-and-people-who-live-off-their-income.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: nómadas digitais (D8)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visado de nómada digital en España 2026 (Tramilex)",
+          "url": "https://tramilex.org/visado-de-nomada-digital-en-espana-2026/",
+          "tipo": "escritório"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "residencia-fiscal",
+      "nome": "Comprovante de residência fiscal",
+      "categoria": "Dinheiro",
+      "para_que": "Exigido pela checklist do D8 (nômade digital, Portugal).",
+      "onde": "Receita Federal (o documento exato não é especificado pela checklist).",
+      "como": [
+        "Pergunte ao VFS ou ao consulado qual documento da Receita aceitam (ex.: declaração de IR ou certidão de situação fiscal).",
+        "Leve também a última declaração de Imposto de Renda."
+      ],
+      "validade": "Recente.",
+      "apostila": "A conferir.",
+      "traducao": "Não.",
+      "custo": "Gratuito.",
+      "vistos": [
+        "pt-d8"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: nómadas digitais (D8)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "a conferir",
+      "obs": null
+    },
+    {
+      "id": "trabalho",
+      "nome": "Contrato ou prova do trabalho",
+      "categoria": "Trabalho e estudo",
+      "para_que": "Mostra o vínculo de trabalho que justifica o visto.",
+      "onde": "Seu empregador ou seus clientes.",
+      "como": [
+        "D1 (Portugal): contrato, promessa de contrato ou manifestação de interesse do empregador português.",
+        "D8 (Portugal): empregado: contrato ou declaração do empregador; autônomo: contrato de sociedade, de prestação de serviços ou documento de serviços prestados.",
+        "Trabalho com contrato (Espanha): autorização inicial de residência e trabalho, pedida pelo empregador na Espanha e assinada por ele.",
+        "Nômade digital (Espanha): contrato ou declaração da empresa estrangeira (com mais de 1 ano de atividade) autorizando o trabalho remoto, vínculo de pelo menos 3 meses.",
+        "Arraigo: contrato(s) de pelo menos 20 h por semana."
+      ],
+      "validade": "Vigente.",
+      "apostila": "Documentos brasileiros que forem públicos, sim; contratos privados, confirme com o consulado.",
+      "traducao": "Espanha: tradução se não estiver em espanhol ou português.",
+      "custo": "Gratuito.",
+      "vistos": [
+        "pt-d1",
+        "pt-d8",
+        "es-ajena",
+        "es-nomada",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: nómadas digitais (D8)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/8-Residence-visa-for-carrying-out-professional-activities-remotely-digital-nomads.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: trabalho por conta alheia",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+trabajo+por+cuenta+ajena",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visado de nómada digital en España 2026 (Tramilex)",
+          "url": "https://tramilex.org/visado-de-nomada-digital-en-espana-2026/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "Ministerio de Inclusión: Hoja 29, arraigo sociolaboral",
+          "url": "https://www.inclusion.gob.es/en/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "diploma",
+      "nome": "Diploma e histórico escolar",
+      "categoria": "Trabalho e estudo",
+      "para_que": "Prova de formação.",
+      "onde": "Sua instituição de ensino.",
+      "como": [
+        "Nômade digital (Espanha): diploma de ensino superior OU prova de 3 anos de experiência.",
+        "D1 (Portugal): comprovante de habilitação se a profissão for regulamentada em Portugal.",
+        "Para matrícula em curso (D4, estudos na Espanha): diploma e histórico costumam ser pedidos pela instituição.",
+        "Apostilar em cartório (pode exigir reconhecimento de firma do diretor/reitor antes)."
+      ],
+      "validade": "Não vence.",
+      "apostila": "Sim.",
+      "traducao": "Espanha: tradução se exigida.",
+      "custo": "Apostila no cartório.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "es-nomada",
+        "es-estudios",
+        "es-estudios-turista"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Visado de nómada digital en España 2026 (Tramilex)",
+          "url": "https://tramilex.org/visado-de-nomada-digital-en-espana-2026/",
+          "tipo": "escritório"
+        },
+        {
+          "titulo": "DN Brasil: documentos para trazer do Brasil para Portugal",
+          "url": "https://dnbrasil.dn.pt/est%C3%A1-de-mudan%C3%A7a-para-portugal-saiba-quais-documentos-trazer-do-brasil",
+          "tipo": "imprensa"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "matricula",
+      "nome": "Carta de aceite e matrícula",
+      "categoria": "Trabalho e estudo",
+      "para_que": "Prova da vaga no curso.",
+      "onde": "A instituição de ensino em Portugal ou na Espanha.",
+      "como": [
+        "D4 (Portugal): comprovante de admissão (ou de que preenche as condições) numa instituição de ensino superior.",
+        "Espanha: admissão e matrícula PAGA num centro autorizado, curso em tempo integral, mínimo de 20 h presenciais por semana; a carta deve trazer datas, valor, calendário e horários.",
+        "Espanha: a carta de aceite também vai anexa no e-mail de pedido de cita (assinada eletronicamente)."
+      ],
+      "validade": "Para o período do curso.",
+      "apostila": "Não (documento estrangeiro já do país de destino).",
+      "traducao": "Não.",
+      "custo": "Matrícula/propinas do curso.",
+      "vistos": [
+        "pt-d4",
+        "es-estudios",
+        "es-estudios-turista"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: estudo e investigação (D4)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: como pedir cita",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "certidoes-familia",
+      "nome": "Certidões de nascimento e casamento",
+      "categoria": "Família",
+      "para_que": "Para levar cônjuge, parceiro ou filhos, e às vezes para outros trâmites.",
+      "onde": "Cartório de Registro Civil onde foi feito o registro.",
+      "como": [
+        "Pedir certidão atualizada (muitos pedem a versão de inteiro teor; confirme com o consulado).",
+        "Apostilar em cartório.",
+        "Espanha: apresentar para cada familiar que vai junto (casamento, união registrada ou nascimento)."
+      ],
+      "validade": "Recente (confirme o prazo com o consulado).",
+      "apostila": "Sim.",
+      "traducao": "Espanha: tradução se exigida.",
+      "custo": "Certidão + apostila no cartório.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "DN Brasil: documentos para trazer do Brasil para Portugal",
+          "url": "https://dnbrasil.dn.pt/est%C3%A1-de-mudan%C3%A7a-para-portugal-saiba-quais-documentos-trazer-do-brasil",
+          "tipo": "imprensa"
+        }
+      ],
+      "status": "a conferir",
+      "obs": null
+    },
+    {
+      "id": "termo-cplp",
+      "nome": "Termo de responsabilidade (CPLP)",
+      "categoria": "Família",
+      "para_que": "Substitui a prova de meios de subsistência para brasileiros em Portugal.",
+      "onde": "Assinado por cidadão português ou estrangeiro com residência em Portugal.",
+      "como": [
+        "O termo garante alimentação, alojamento e custos de afastamento em caso de permanência irregular.",
+        "Assinatura reconhecida em notário.",
+        "Junto: declaração de IRS (último ano) e extrato bancário (últimos 3 meses) de quem assina.",
+        "No D1, o termo é da empresa que acolhe o trabalhador."
+      ],
+      "validade": "Recente.",
+      "apostila": "Assinatura reconhecida.",
+      "traducao": "Não.",
+      "custo": "Custo do notário.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: reformados e rendimentos (D7)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/6-Residence-visa-for-the-establishment-of-residence-of-retired-people,-religious-people-and-people-who-live-off-their-income.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Checklist oficial VFS: atividade profissional subordinada (D1)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/5-Residence-visa-for-exercising-subordinate-professional-activity-.pdf",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "menores",
+      "nome": "Autorização de viagem de menores",
+      "categoria": "Família",
+      "para_que": "Para filhos menores que não viajam com os dois pais.",
+      "onde": "Cartório (assinatura reconhecida) ou decisão judicial.",
+      "como": [
+        "Autorização do pai/mãe que não viaja (ou de ambos), com assinatura reconhecida.",
+        "Cópia do documento de identidade dos pais.",
+        "Espanha (estudos): se o menor não está sob guarda dos pais, autorização indicando instituição, período e atividade."
+      ],
+      "validade": "—",
+      "apostila": "Sim, se o consulado pedir legalização.",
+      "traducao": "Espanha: tradução se exigida.",
+      "custo": "Cartório.",
+      "vistos": [
+        "pt-d4",
+        "es-estudios"
+      ],
+      "fontes": [
+        {
+          "titulo": "Checklist oficial VFS: estudo e investigação (D4)",
+          "url": "https://vfsglobal.com/portugal/brazil/pdf/7-Residence-visa-for-research,-study,-high-school-student-exchange,-internship-and-volunteering.pdf",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: visto de estudos",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+estudios",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    },
+    {
+      "id": "permanencia",
+      "nome": "Provas de permanência na Espanha",
+      "categoria": "Trabalho e estudo",
+      "para_que": "Só para o arraigo: mostram 2 anos contínuos no país.",
+      "onde": "Prefeitura (empadronamiento), serviços de saúde, contratos, recibos.",
+      "como": [
+        "Registro no padrón municipal (empadronamiento), a prova mais usada.",
+        "Outros documentos com data: consultas médicas, contratos, recibos, matrículas."
+      ],
+      "validade": "Contínuos por 2 anos.",
+      "apostila": "Não (documentos espanhóis).",
+      "traducao": "Não.",
+      "custo": "Gratuito.",
+      "vistos": [
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Ministerio de Inclusión: Hoja 29, arraigo sociolaboral",
+          "url": "https://www.inclusion.gob.es/en/web/migraciones/w/29.-autorizacion-de-residencia-temporal-por-circunstancias-excepcionales.-arraigo-sociolaboral.",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Arraigo sociolaboral (RD 1155/2024): requisitos 2026",
+          "url": "https://www.gestolab.com/blog/arraigo-sociolaboral-rd-1155-2024-requisitos-contrato-guia-2026",
+          "tipo": "escritório"
+        }
+      ],
+      "status": "a conferir",
+      "obs": null
+    },
+    {
+      "id": "taxas",
+      "nome": "Comprovantes de pagamento das taxas",
+      "categoria": "Formulários e taxas",
+      "para_que": "Sem o pagamento, o pedido não é recebido.",
+      "onde": "Portugal: no VFS. Espanha: consulado e modelo 790.",
+      "como": [
+        "Portugal: R$ 819,00 (consular R$ 667,33 + processamento R$ 151,67), cartão no dia ou depósito na conta do VFS; não aceitam dinheiro.",
+        "Espanha: taxa do visto no consulado (confira a tabela) e, na residência não lucrativa, modelo 790 código 052, epígrafe 2.1, em 2 vias (pode pagar online).",
+        "Taxas não são devolvidas se o visto for recusado."
+      ],
+      "validade": "—",
+      "apostila": "—",
+      "traducao": "—",
+      "custo": "Veja os valores acima.",
+      "vistos": [
+        "pt-d1",
+        "pt-d4",
+        "pt-d7",
+        "pt-d8",
+        "es-estudios",
+        "es-nolucrativa",
+        "es-ajena",
+        "es-nomada",
+        "es-estudios-turista",
+        "es-arraigo"
+      ],
+      "fontes": [
+        {
+          "titulo": "VFS Global Portugal/Brasil: vistos de longa duração",
+          "url": "https://vfsglobal.com/portugal/brazil/longstay-visa.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "VFS Global Portugal/Brasil: como solicitar",
+          "url": "https://vfsglobal.com/portugal/brazil/how-to-apply.html",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: residência não lucrativa",
+          "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=Brasil&scd=263&scs=Visados+Nacionales+-+Visado+de+residencia+no+lucrativa",
+          "tipo": "oficial"
+        },
+        {
+          "titulo": "Consulado da Espanha em SP: taxas consulares",
+          "url": "https://www.exteriores.gob.es/Consulados/SAOPAULO/es/ServiciosConsulares/Documents/Tasas%20Consulares.pdf",
+          "tipo": "oficial"
+        }
+      ],
+      "status": "confirmado",
+      "obs": null
+    }
+  ]
+}

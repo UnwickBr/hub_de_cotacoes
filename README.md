@@ -119,3 +119,26 @@ escolhido por IA.
 
 A coleta roda junto com a do câmbio, a cada 30 min, na tabela `noticias_imigracao`. Essas
 notícias não entram na nota do euro nem na do dólar. Para coletar à mão: `python imigracao.py`.
+
+## Vistos: facilidade de imigrar
+
+Página `http://localhost:8050/imigracao/vistos` (aba "Vistos" no jornal de imigração). Perfil:
+brasileiro sem outra cidadania europeia.
+
+- **Dados:** `vistos.json` guarda requisitos, valores, passo a passo e fontes de cada visto, com a
+  data em que foram conferidos. Cada item está marcado como "confirmado" ou "a conferir". As
+  listas de documentos de Portugal vêm das checklists oficiais do VFS Global; as da Espanha, das
+  páginas do Consulado da Espanha em São Paulo.
+- **Nota de 0 a 100:** sai de regras fixas em `vistos.py`. O visto começa com 100 e ganha ou perde
+  pontos pelos mesmos critérios (renda exigida em múltiplos do salário mínimo, oferta de emprego,
+  fila da AIMA, idioma, prazo para a nacionalidade…). A página mostra a conta de cada visto e a
+  tabela completa de regras.
+- **Alertas:** notícias recentes do jornal que citam aquele visto aparecem no cartão ("pode ter
+  mudado").
+- **Passo a passo:** as caixinhas marcadas ficam salvas no navegador.
+- **Lista de documentos:** são 22 documentos (passaporte, antecedentes, apostila, tradução, seguro
+  ou PB4, atestado médico, comprovantes de renda, contrato, diploma, certidões, termo CPLP, taxas…).
+  Cada um traz onde tirar no Brasil, como fazer, validade, apostila, tradução, custo, em quais
+  vistos é exigido e as fontes. Dá para filtrar por visto e marcar o que já tem.
+
+Não é aconselhamento jurídico: confirme no consulado antes de decidir.
