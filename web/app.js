@@ -71,10 +71,16 @@ function registrarLocale() {
   } });
   registrarLocale.ok = true;
 }
+// tela de toque: sem zoom por arrasto, para o dedo rolar a página em vez de prender no gráfico
+const TOQUE = matchMedia("(pointer: coarse)").matches;
 function lay(extra = {}) {
   const l = structuredClone(BASE);
   for (const [k, v] of Object.entries(extra)) {
     l[k] = (v && typeof v === "object" && !Array.isArray(v) && l[k]) ? { ...l[k], ...v } : v;
+  }
+  if (TOQUE) {
+    l.dragmode = false;
+    for (const k of Object.keys(l)) if (/^[xy]axis\d*$/.test(k)) l[k] = { ...l[k], fixedrange: true };
   }
   return l;
 }
@@ -828,6 +834,19 @@ $$(".secao").forEach((s) => ioNav.observe(s));
 
 /* ============================================================ eventos */
 $("#btn-atualizar").addEventListener("click", atualizar);
+
+/* menu do celular */
+function menu(abrir) {
+  const b = $("#btn-menu"), m = $("#menu-movel");
+  abrir = abrir ?? m.hidden;
+  m.hidden = !abrir;
+  b.setAttribute("aria-expanded", abrir);
+  b.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+}
+$("#btn-menu").addEventListener("click", (ev) => { ev.stopPropagation(); menu(); });
+$("#menu-movel").addEventListener("click", (ev) => { if (ev.target.closest("a")) menu(false); });
+document.addEventListener("click", (ev) => { if (!$("#menu-movel").hidden && !ev.target.closest("#menu-movel")) menu(false); });
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !$("#menu-movel").hidden) { menu(false); $("#btn-menu").focus(); } });
 document.addEventListener("click", (ev) => {
   const mo = ev.target.closest("[data-moeda]");
   if (mo) {

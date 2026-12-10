@@ -293,3 +293,8 @@ button { font: inherit; }
 .doc-vistos .sub, .doc-fontes .sub { display: block; margin: 0 0 2px; }
 .doc-vistos a, .doc-fontes a { color: var(--tinta-2); } .doc-vistos a:hover, .doc-fontes a:hover { color: var(--acento); text-decoration: underline; }
 @media (max-width: 640px) { .doc-dl { grid-template-columns: 1fr; } .docs-ctrl { min-width: 0; width: 100%; } }
+
+/* celular: esmaece a borda da barra de editorias para mostrar que ela rola para o lado */
+@media (max-width: 1100px) {
+  .editorias-linha { -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); padding-right: 40px; }
+}
