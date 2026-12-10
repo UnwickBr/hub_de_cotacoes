@@ -46,10 +46,16 @@ def coletar(silencioso=False):
         except Exception:
             pass
 
+    erros_hist = []
     for par in PARES:
         if len(db.ler_cotacoes(par)) < 200:
             log(f"Baixando histórico de {PARES[par]}...")
-            novas += db.salvar_cotacoes(fontes.historico(par))
+            try:
+                novas += db.salvar_cotacoes(fontes.historico(par))
+            except Exception as e:  # um par sem histórico não impede os outros
+                erros_hist.append(f"{par}: {e.__class__.__name__}")
+    if erros_hist:
+        log("Histórico com erro: " + "; ".join(erros_hist))
 
     brutas, erros = fontes.noticias()
     relevantes = noticias.preparar(brutas)
@@ -146,7 +152,10 @@ def texto_moeda(moeda, a, atuais):
 def ultimas_cotacoes():
     saida = {}
     for par in PARES:
-        c = db.ler_cotacoes(par).iloc[-1].to_dict()
+        df = db.ler_cotacoes(par)
+        if df.empty:  # ex.: turismo sem dados porque a AwesomeAPI está recusando
+            continue
+        c = df.iloc[-1].to_dict()
         c["data_hora"] = str(c["data_hora"])
         saida[par] = c
     return saida

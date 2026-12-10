@@ -83,10 +83,34 @@ def cotacao_yahoo():
 
 
 def historico(par, dias=360):
-    """Histórico diário (a API devolve até ~360 dias)."""
-    r = requests.get(f"{API}/daily/{par}/{dias}", headers=_cab_awesome(), timeout=30)
+    """Histórico diário (a API devolve até ~360 dias). Se a AwesomeAPI recusar, usa o Yahoo
+    para os pares que ele tem (o turismo só existe na AwesomeAPI)."""
+    try:
+        r = requests.get(f"{API}/daily/{par}/{dias}", headers=_cab_awesome(), timeout=30)
+        r.raise_for_status()
+        return [_linha(par, item, "historico") for item in r.json()]
+    except Exception:
+        if par not in YAHOO:
+            raise
+        return historico_yahoo(par)
+
+
+def historico_yahoo(par):
+    """Último ano, um ponto por dia (fechamento do Yahoo: preço médio entre compra e venda)."""
+    r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{YAHOO[par]}",
+                     params={"interval": "1d", "range": "1y"}, headers=CABECALHO, timeout=20)
     r.raise_for_status()
-    return [_linha(par, item, "historico") for item in r.json()]
+    res = r.json()["chart"]["result"][0]
+    q = res["indicators"]["quote"][0]
+    linhas, ant = [], None
+    for ts, f, h, lo in zip(res.get("timestamp") or [], q["close"], q["high"], q["low"]):
+        if not f:
+            continue
+        linhas.append({"par": par, "ts": int(ts), "data_hora": _ts_para_texto(ts), "compra": float(f), "venda": float(f),
+                       "maxima": float(h or f), "minima": float(lo or f),
+                       "variacao": (f / ant - 1) * 100 if ant else 0.0, "origem": "historico"})
+        ant = f
+    return linhas
 
 
 def recentes(par, n=100):

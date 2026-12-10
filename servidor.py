@@ -113,8 +113,9 @@ def _bloco_moeda(moeda, cot, df_not, df_not4):
             sent.append({"dia": dia, "alta": int((g[col] > 0).sum()), "baixa": int((g[col] < 0).sum()),
                          "saldo": float(g[col].sum())})
 
-    com, tur = cot[m["par"]].iloc[-1], cot[m["turismo"]].iloc[-1]
-    spread = (tur["venda"] / com["venda"] - 1) * 100
+    com = cot[m["par"]].iloc[-1]
+    tem_tur = m["turismo"] in cot   # o turismo só vem da AwesomeAPI; pode faltar se ela estiver recusando
+    spread = (cot[m["turismo"]].iloc[-1]["venda"] / com["venda"] - 1) * 100 if tem_tur else None
 
     # dados para as regras de dicas: fatores mais citados nas manchetes que puxam no mesmo sentido do índice
     fatores = Counter()
@@ -128,7 +129,7 @@ def _bloco_moeda(moeda, cot, df_not, df_not4):
         [f for f, _ in fatores.most_common(3)], derivado, atraso, teste)
 
     return {
-        "nome": m["nome"], "simbolo": m["simbolo"], "par": m["par"], "turismo": m["turismo"],
+        "nome": m["nome"], "simbolo": m["simbolo"], "par": m["par"], "turismo": m["turismo"] if tem_tur else None,
         "preco": preco, "derivado": derivado, "atraso_min": atraso,
         "spread_turismo": spread,
         "conselhos": conselhos,
@@ -155,6 +156,10 @@ def _bloco_moeda(moeda, cot, df_not, df_not4):
 
 def montar_painel():
     cot = {par: db.ler_cotacoes(par) for par in PARES}
+    cot = {par: df for par, df in cot.items() if len(df)}
+    faltam = [PARES[p] for p in (MOEDAS["EUR"]["par"], MOEDAS["USD"]["par"], PAR_CRUZADO) if p not in cot]
+    if faltam:
+        raise ValueError("Ainda sem cotações de " + ", ".join(faltam) + ". Clique em Atualizar em alguns minutos.")
     df_not, df_not4 = db.ler_noticias(dias=7), db.ler_noticias(dias=4)
     chave = tuple(int(df["ts"].max()) for df in cot.values())
     chave += (len(df_not), len(db.ler_sinais(500)))
@@ -165,6 +170,8 @@ def montar_painel():
     ts_max = max(int(df["ts"].max()) for df in cot.values())
     pares, series = {}, {}
     for par, nome in PARES.items():
+        if par not in cot:
+            continue
         df = cot[par]
         u = df.iloc[-1]
         s = analise.serie_diaria(df)

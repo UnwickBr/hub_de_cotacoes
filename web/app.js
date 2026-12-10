@@ -156,11 +156,12 @@ function renderSegs() {
       <i>${mo === "EUR" ? "€" : "$"}</i><span>${esc(m.nome)}</span></button>`).join("");
   const m = M();
   const btn = (par, rot, alvo) => `<button type="button" data-${alvo}="${par}" class="${(alvo === "par" ? E.par : E.parMerc) === par ? "ativo" : ""}">${rot}</button>`;
-  $("#seg-par-hero").innerHTML = btn(m.par, "Comercial", "par") + btn(m.turismo, "Turismo", "par");
-  $("#seg-par").innerHTML = btn(m.par, "Comercial", "merc") + btn(m.turismo, "Turismo", "merc") +
+  const tur = m.turismo && E.d.pares[m.turismo];   // pode faltar se a fonte do turismo estiver fora
+  $("#seg-par-hero").innerHTML = btn(m.par, "Comercial", "par") + (tur ? btn(m.turismo, "Turismo", "par") : "");
+  $("#seg-par").innerHTML = btn(m.par, "Comercial", "merc") + (tur ? btn(m.turismo, "Turismo", "merc") : "") +
     btn(E.d.par_cruzado, "Euro em US$", "merc");
   const bi = (par, rot) => `<button type="button" data-intra="${par}" class="${E.parIntra === par ? "ativo" : ""}">${rot}</button>`;
-  $("#seg-par-intra").innerHTML = bi(m.par, "Comercial") + bi(m.turismo, "Turismo") + bi(E.d.par_cruzado, "Euro em US$");
+  $("#seg-par-intra").innerHTML = bi(m.par, "Comercial") + (tur ? bi(m.turismo, "Turismo") : "") + bi(E.d.par_cruzado, "Euro em US$");
 }
 
 /* ============================================================ hero */
@@ -277,8 +278,10 @@ function renderFaixa() {
   const idx = m.indice_noticias;
   const media = p.media_30d, agora = precoDe(E.par);
   const itens = [
-    [outro === m.turismo ? `${m.nome} turismo` : `${m.nome} comercial`, din(outro, precoDe(outro)),
-      outro === m.turismo ? pct(m.spread_turismo) : ""],
+    outro && d.pares[outro]
+      ? [outro === m.turismo ? `${m.nome} turismo` : `${m.nome} comercial`, din(outro, precoDe(outro)),
+         outro === m.turismo ? pct(m.spread_turismo) : ""]
+      : [`${m.nome} turismo`, "—", "sem dados agora"],
     ["Posição em 90 dias", `${fmt(p.percentil_90d, 0)}%`, "0% = mais barato"],
     ["Mín · máx 90 dias", `${fmt(p.min_90d, 2)} · ${fmt(p.max_90d, 2)}`, ""],
     ["Média 30 dias", din(E.par, media), pct((agora / media - 1) * 100)],
