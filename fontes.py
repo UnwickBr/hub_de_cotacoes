@@ -128,14 +128,24 @@ def _ler_feed(nome, url):
 
 def noticias():
     """Lê todos os feeds. Retorna (lista de notícias, lista de erros)."""
-    todas, erros, vistos = [], [], set()
-    for nome, url in FEEDS.items():
+    from concurrent.futures import ThreadPoolExecutor
+
+    def ler(item):
         try:
-            for n in _ler_feed(nome, url):
-                chave = n["titulo"].lower()
-                if chave not in vistos:
-                    vistos.add(chave)
-                    todas.append(n)
+            return _ler_feed(*item), None
         except Exception as e:  # um feed fora do ar não deve parar o bot
-            erros.append(f"{nome}: {e.__class__.__name__}")
+            return [], e
+
+    with ThreadPoolExecutor(max_workers=8) as ex:  # todos os feeds ao mesmo tempo
+        resultados = list(ex.map(ler, FEEDS.items()))
+    todas, erros, vistos = [], [], set()
+    for nome, (itens, erro) in zip(FEEDS, resultados):
+        if erro is not None:
+            erros.append(f"{nome}: {erro.__class__.__name__}")
+            continue
+        for n in itens:
+            chave = n["titulo"].lower()
+            if chave not in vistos:
+                vistos.add(chave)
+                todas.append(n)
     return todas, erros

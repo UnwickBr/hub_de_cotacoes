@@ -59,17 +59,7 @@ OUTROS = re.compile(r"\beua\b|estados unidos|ee\.? ?uu|\busa\b|trump|uscis|\bice
 SOBRE_IMIGRACAO = re.compile(r"imigra|inmigra|migra|estrangeir|extranjer|autoriza[çc][ãa]o de resid|"
                              r"vistos?\b|visados?\b|nacionalidad|cidadania|\baima\b|arraigo|asilo|refugi|remigra", re.I)
 
-ESQUEMA = """
-CREATE TABLE IF NOT EXISTS noticias_imigracao (
-    link       TEXT PRIMARY KEY,
-    titulo     TEXT NOT NULL,
-    fonte      TEXT,
-    publicada  TEXT,                    -- horário de Brasília
-    pais       TEXT,                    -- ES | PT | ES,PT
-    temas      TEXT,                    -- separados por vírgula
-    coletada   TEXT DEFAULT (datetime('now','localtime'))
-);
-"""
+# a tabela noticias_imigracao é criada em db.py (vale para SQLite e Postgres)
 
 
 def classificar(titulo, resumo, pais_feed):
@@ -103,11 +93,11 @@ OG_IMAGEM = [re.compile(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:i
              re.compile(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', re.I)]
 
 
-def _bing(q, mkt):
+def _bing(q, mkt, timeout=(10, 30)):
     import xml.etree.ElementTree as ET
     from urllib.parse import parse_qs, urlparse
     r = fontes.requests.get("https://www.bing.com/news/search", params={"q": q, "format": "rss", "mkt": mkt},
-                            headers=NAVEGADOR, timeout=(10, 30))
+                            headers=NAVEGADOR, timeout=timeout)
     r.raise_for_status()
     itens = []
     for it in ET.fromstring(r.content).iter("item"):
@@ -146,51 +136,56 @@ def _tentar(f, *args):
         return f(*args)
 
 
-def coletar(max_paginas=8):
-    """Lê os feeds e grava as manchetes novas. Retorna (novas, erros)."""
+def coletar(max_paginas=8, rapido=False):
+    """Lê os feeds (todos ao mesmo tempo) e grava as manchetes novas. Retorna (novas, erros).
+
+    rapido: tempo de espera curto e sem segunda tentativa (para a nuvem, onde a requisição tem limite).
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    t_bing = (5, 10) if rapido else (10, 30)
     fontes_lidas = [(nome, lambda u=url: fontes._ler_feed(nome, u), pais) for nome, (url, pais) in FEEDS.items()]
-    fontes_lidas += [(f"Bing: {q}", lambda q=q, m=m: _bing(q, m), pais) for q, m, pais in BING]
-    linhas, erros, vistos = [], [], set()
-    for nome, ler_fonte, pais in fontes_lidas:
+    fontes_lidas += [(f"Bing: {q}", lambda q=q, m=m: _bing(q, m, t_bing), pais) for q, m, pais in BING]
+
+    def ler(f):
         try:
-            for n in _tentar(ler_fonte):
-                if n["link"] in vistos:
-                    continue
-                vistos.add(n["link"])
-                c = classificar(n["titulo"], n["resumo"], pais)
-                if c:
-                    linhas.append({"imagem": None, **n, "pais": c[0], "temas": c[1]})
+            return f() if rapido else _tentar(f), None
         except Exception as e:  # uma fonte fora do ar não para as outras
-            erros.append(f"{nome}: {e.__class__.__name__}")
+            return [], e
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        resultados = list(ex.map(lambda x: ler(x[1]), fontes_lidas))
+    linhas, erros, vistos = [], [], set()
+    for (nome, _, pais), (itens, erro) in zip(fontes_lidas, resultados):
+        if erro is not None:
+            erros.append(f"{nome}: {erro.__class__.__name__}")
+            continue
+        for n in itens:
+            if n["link"] in vistos:
+                continue
+            vistos.add(n["link"])
+            c = classificar(n["titulo"], n["resumo"], pais)
+            if c:
+                linhas.append({"imagem": None, **n, "pais": c[0], "temas": c[1], "coletada": db.agora_brasilia()})
     with db.conexao() as con:
-        _preparar(con)
         conhecidos = {r[0] for r in con.execute("SELECT link FROM noticias_imigracao WHERE imagem IS NOT NULL")}
         # matérias do Bing sem imagem (têm o endereço real): busca a imagem na página do jornal
         faltam = [n for n in linhas if not n["imagem"] and "news.google.com" not in n["link"]
                   and n["link"] not in conhecidos][:max_paginas]
-        for n in faltam:
-            n["imagem"] = _imagem_da_pagina(n["link"])
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            for n, img in zip(faltam, ex.map(lambda n: _imagem_da_pagina(n["link"]), faltam)):
+                n["imagem"] = img
         antes = con.total_changes
         con.executemany(
-            """INSERT INTO noticias_imigracao (link, titulo, fonte, publicada, pais, temas, resumo, imagem)
-               VALUES (:link, :titulo, :fonte, :publicada, :pais, :temas, :resumo, :imagem)
+            """INSERT INTO noticias_imigracao (link, titulo, fonte, publicada, pais, temas, resumo, imagem, coletada)
+               VALUES (:link, :titulo, :fonte, :publicada, :pais, :temas, :resumo, :imagem, :coletada)
                ON CONFLICT(link) DO UPDATE SET imagem = COALESCE(noticias_imigracao.imagem, excluded.imagem),
                                                resumo = COALESCE(noticias_imigracao.resumo, excluded.resumo)""", linhas)
         return con.total_changes - antes, erros
 
 
-def _preparar(con):
-    con.executescript(ESQUEMA)
-    cols = {c[1] for c in con.execute("PRAGMA table_info(noticias_imigracao)")}
-    for col in ("resumo", "imagem"):
-        if col not in cols:
-            con.execute(f"ALTER TABLE noticias_imigracao ADD COLUMN {col} TEXT")
-
-
 def reclassificar():
     """Aplica as regras atuais às manchetes guardadas; apaga as que deixaram de valer."""
     with db.conexao() as con:
-        _preparar(con)
         for link, titulo, pais, resumo in con.execute(
                 "SELECT link, titulo, pais, COALESCE(resumo, '') FROM noticias_imigracao").fetchall():
             c = classificar(titulo, resumo, pais if "," not in pais else None)
@@ -202,11 +197,8 @@ def reclassificar():
 
 def ler(dias=30):
     with db.conexao() as con:
-        _preparar(con)
-        df = pd.read_sql_query(
-            """SELECT titulo, fonte, link, publicada, pais, temas, resumo, imagem FROM noticias_imigracao
-               WHERE publicada >= datetime('now', '-3 hours', ?) ORDER BY publicada DESC""",
-            con, params=(f"-{dias} days",))
+        df = con.ler("""SELECT titulo, fonte, link, publicada, pais, temas, resumo, imagem FROM noticias_imigracao
+                        WHERE publicada >= ? ORDER BY publicada DESC""", (db._corte(dias),))
     # a mesma manchete vinda de duas fontes (Google e Bing): fica a que tem imagem, senão a mais antiga
     df["chave"] = df["titulo"].str.lower().str.replace(r"\W+", " ", regex=True).str.strip()
     df["_sem_img"] = df["imagem"].isna()

@@ -5,8 +5,16 @@
 
 Enquanto estiver rodando, coleta cotação e notícias a cada INTERVALO_MIN minutos e
 dispara os mesmos alertas do `bot.py monitorar`.
+
+Na nuvem (Vercel) não há processo sempre ligado: a coleta roda sob demanda, quando alguém abre
+o painel e os dados estão velhos, e uma vez por dia pelo cron (/api/cron). O banco é Postgres
+(variável DATABASE_URL) e o acesso pede senha (variável PAINEL_SENHA).
 """
+import hashlib
+import hmac
+import json
 import math
+import os
 import sys
 import threading
 import time
@@ -17,8 +25,12 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import plotly
-from flask import Flask, abort, jsonify, redirect, request, send_file, send_from_directory
+from flask import Flask, Response, abort, jsonify, make_response, redirect, request, send_file, send_from_directory
+
+# horário de Brasília em qualquer servidor (UTC−3, sem horário de verão desde 2019)
+if hasattr(time, "tzset"):
+    os.environ["TZ"] = "<-03>3"
+    time.tzset()
 
 import analise
 import bot
@@ -33,9 +45,13 @@ from config import BANCO, INTERVALO_MIN, MOEDAS, PAR_CRUZADO, PAR_PRINCIPAL, PAR
 PORTA = 8050
 WEB = Path(__file__).with_name("web")
 IMAGENS = BANCO.parent / "imagens"   # cache das fotos das notícias
-PLOTLY_JS = Path(plotly.__file__).parent / "package_data" / "plotly.min.js"
+PLOTLY_JS = WEB / "vendor" / "plotly.min.js"   # cópia local: não depende do pacote plotly
+NUVEM = bool(os.getenv("VERCEL"))
+SENHA = os.getenv("PAINEL_SENHA", "")
+CRON_SECRET = os.getenv("CRON_SECRET", "")
 
 app = Flask(__name__)
+app.secret_key = os.getenv("FLASK_SECRET") or hashlib.sha256(("radar:" + SENHA).encode()).hexdigest()
 _trava = threading.Lock()
 _cache = {"chave": None, "dados": None}
 _estado_alertas = {}
@@ -144,7 +160,7 @@ def montar_painel():
     chave += (len(df_not), len(db.ler_sinais(500)))
     chave += tuple(round(noticias.termometro(df_not4, mo)[0], 2) for mo in MOEDAS)  # decai com o tempo
     if _cache["chave"] == chave:
-        return {**_cache["dados"], "ultima_coleta": _ultima_coleta}
+        return {**_cache["dados"], "ultima_coleta": _estado("coleta_cambio", _ultima_coleta)}
 
     ts_max = max(int(df["ts"].max()) for df in cot.values())
     pares, series = {}, {}
@@ -188,27 +204,63 @@ def montar_painel():
     }
     dados = _limpo(dados)
     _cache.update(chave=chave, dados=dados)
-    return {**dados, "ultima_coleta": _ultima_coleta}
+    return {**dados, "ultima_coleta": _estado("coleta_cambio", _ultima_coleta)}
 
 
-def coletar_agora():
+def _registrar(chave, estado, erro):
+    estado.update(quando=datetime.now().strftime("%d/%m %H:%M"), erro=erro)
+    try:
+        db.gravar_controle(chave, time.time())
+        db.gravar_controle(chave + ":estado", json.dumps(estado))
+    except Exception:
+        pass
+
+
+def _estado(chave, estado):
+    """Último estado de uma coleta: da memória (no PC) ou do banco (na nuvem)."""
+    if NUVEM:
+        try:
+            v = db.ler_controle(chave + ":estado")
+            if v:
+                return json.loads(v)
+        except Exception:
+            pass
+    return estado
+
+
+def coletar_cambio():
     with _trava:
         try:
             bot.ciclo(_estado_alertas)  # coleta, grava sinal e dispara alertas
-            _ultima_coleta.update(quando=datetime.now().strftime("%d/%m %H:%M"), erro=None)
+            _registrar("coleta_cambio", _ultima_coleta, None)
         except Exception as e:
-            _ultima_coleta.update(quando=datetime.now().strftime("%d/%m %H:%M"),
-                                  erro=f"{e.__class__.__name__}: {e}")
-        coletar_imigracao()
+            _registrar("coleta_cambio", _ultima_coleta, f"{e.__class__.__name__}: {e}")
 
 
-def coletar_imigracao():
+def coletar_agora():
+    coletar_cambio()
+    coletar_imigracao()
+
+
+def coletar_imigracao(max_paginas=8):
     """Aba de imigração: independente do câmbio, um erro aqui não afeta a cotação."""
     try:
-        _, erros = imigracao.coletar()
-        _imig.update(quando=datetime.now().strftime("%d/%m %H:%M"), erro="; ".join(erros) or None)
+        _, erros = imigracao.coletar(max_paginas=max_paginas, rapido=NUVEM)
+        _registrar("coleta_imig", _imig, "; ".join(erros) or None)
     except Exception as e:
-        _imig.update(quando=datetime.now().strftime("%d/%m %H:%M"), erro=f"{e.__class__.__name__}: {e}")
+        _registrar("coleta_imig", _imig, f"{e.__class__.__name__}: {e}")
+
+
+def _sob_demanda(chave, minutos, funcao):
+    """Na nuvem: roda a coleta se a última passou de `minutos`. No PC, os laços já cuidam disso."""
+    if not NUVEM:
+        return
+    try:
+        if db.minutos_desde(chave) >= minutos:
+            db.gravar_controle(chave, time.time())   # marca antes: evita duas coletas ao mesmo tempo
+            funcao()
+    except Exception as e:
+        app.logger.warning("coleta %s falhou: %s", chave, e)
 
 
 def _laco_coleta():
@@ -240,7 +292,7 @@ def montar_intraday(par, horas, minutos):
     par_yahoo = par + fontes.SUFIXO_YAHOO if par in fontes.YAHOO else None
     pares = [par] + ([par_yahoo] if par_yahoo else []) + ([MOEDAS["USD"]["par"], PAR_CRUZADO] if com_calc else [])
     fim = db.ultimo_ts_intraday(pares)
-    base = {"par": par, "horas": horas, "minutos": minutos, "coleta": _intraday, "series": {}}
+    base = {"par": par, "horas": horas, "minutos": minutos, "coleta": _estado("coleta_intraday", _intraday), "series": {}}
     if not fim:
         return base
     df = db.ler_intraday(pares, fim - horas * 3600)
@@ -282,6 +334,8 @@ def _coletar_intraday(completo, com_yahoo=False, dias_yahoo=1):
     except Exception as e:
         erros.append(f"AwesomeAPI: {e.__class__.__name__}")
     if com_yahoo:
+        if dias_yahoo >= 5:
+            db.gravar_controle("yahoo_5d", time.time())
         for par in fontes.YAHOO:
             try:
                 linhas += fontes.yahoo(par, dias_yahoo)
@@ -303,6 +357,82 @@ def _laco_intraday():
         _intraday["quando"] = datetime.now().strftime("%H:%M:%S")
         i += 1
         time.sleep(60)
+
+
+# ------------------------------------------------------------------ senha
+
+LIVRES = ("/login", "/logout", "/api/cron")
+
+
+def _token():
+    return hmac.new(app.secret_key.encode(), b"ok", "sha256").hexdigest()
+
+
+@app.before_request
+def exigir_senha():
+    if NUVEM and not db.PG:
+        return ("Falta configurar o banco: crie um Postgres (ex.: Neon) no painel da Vercel e "
+                "defina a variável DATABASE_URL. Veja a seção \"Publicar na Vercel\" do README."), 503
+    if NUVEM and not SENHA:
+        return "Falta definir a variável PAINEL_SENHA no painel da Vercel (o painel não fica aberto sem senha).", 503
+    if not SENHA or request.path.startswith(LIVRES):
+        return None
+    if hmac.compare_digest(request.cookies.get("radar_acesso", ""), _token()):
+        return None
+    if request.path.startswith("/api/") or request.path in ("/img", "/plotly.min.js"):
+        return jsonify({"erro": "faça login"}), 401
+    return redirect(f"/login?volta={request.full_path.rstrip('?')}")
+
+
+PAGINA_LOGIN = """<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Entrar · Radar do Câmbio</title>
+<style>html,body{margin:0;height:100%;background:#08090b;color:#f2efe8;font-family:system-ui,sans-serif}
+main{min-height:100%;display:grid;place-items:center}form{width:min(340px,90vw);display:grid;gap:14px}
+h1{font-weight:400;font-size:28px;margin:0}p{margin:0;color:rgba(242,239,232,.6);font-size:14px}
+input{padding:12px 14px;border-radius:12px;border:1px solid rgba(242,239,232,.2);background:#111317;color:inherit;font:inherit}
+button{padding:12px;border:0;border-radius:999px;background:#dcc28a;color:#08090b;font:inherit;font-weight:600;cursor:pointer}
+.erro{color:#ff7d6e}</style></head><body><main><form method="post">
+<h1>Radar do Câmbio</h1><p>Painel privado. Digite a senha.</p>{erro}
+<input type="password" name="senha" autocomplete="current-password" aria-label="Senha" autofocus required>
+<input type="hidden" name="volta" value="{volta}"><button type="submit">Entrar</button></form></main></body></html>"""
+
+
+@app.route("/login", methods=["GET", "POST"])
+def login():
+    from html import escape
+    volta = request.values.get("volta", "/")
+    if not volta.startswith("/") or volta.startswith("//"):
+        volta = "/"
+    if request.method == "POST":
+        if SENHA and hmac.compare_digest(request.form.get("senha", ""), SENHA):
+            r = make_response(redirect(volta))
+            r.set_cookie("radar_acesso", _token(), max_age=60 * 60 * 24 * 30, httponly=True,
+                         secure=NUVEM, samesite="Lax")
+            return r
+        time.sleep(1)  # atrasa tentativas seguidas
+        return PAGINA_LOGIN.replace("{erro}", '<p class="erro">Senha incorreta.</p>').replace("{volta}", escape(volta)), 401
+    return PAGINA_LOGIN.replace("{erro}", "").replace("{volta}", escape(volta))
+
+
+@app.get("/logout")
+def logout():
+    r = make_response(redirect("/login"))
+    r.delete_cookie("radar_acesso")
+    return r
+
+
+# ------------------------------------------------------------------ cron (nuvem)
+
+@app.get("/api/cron")
+def api_cron():
+    """Chamado pelo agendador da Vercel. Exige o CRON_SECRET (a Vercel envia no cabeçalho)."""
+    if not CRON_SECRET or not hmac.compare_digest(request.headers.get("Authorization", ""), f"Bearer {CRON_SECRET}"):
+        return jsonify({"erro": "não autorizado"}), 401
+    coletar_cambio()
+    _coletar_intraday(True, com_yahoo=True, dias_yahoo=5)
+    db.podar_intraday()
+    coletar_imigracao(max_paginas=4)
+    return jsonify({"cambio": _ultima_coleta, "imigracao": _imig})
 
 
 # ------------------------------------------------------------------ rotas
@@ -350,6 +480,7 @@ def plotly_js():
 
 @app.get("/api/painel")
 def api_painel():
+    _sob_demanda("coleta_cambio", 30, coletar_cambio)
     try:
         return jsonify(montar_painel())
     except ValueError as e:  # histórico ainda vazio
@@ -363,6 +494,10 @@ def api_intraday():
     minutos = request.args.get("min", 5, type=int)
     if par not in PARES or horas not in JANELAS_H or minutos not in INTERVALOS_MIN:
         return jsonify({"erro": "parâmetro inválido"}), 400
+    # na nuvem: cotação atual a cada minuto e o Yahoo (minuto a minuto, 5 dias) a cada 5 minutos
+    _sob_demanda("coleta_yahoo", 5, lambda: _coletar_intraday(False, com_yahoo=True,
+                                                               dias_yahoo=5 if db.minutos_desde("yahoo_5d") > 1440 else 1))
+    _sob_demanda("coleta_intraday", 1, lambda: _coletar_intraday(False))
     return jsonify(montar_intraday(par, horas, minutos))
 
 
@@ -372,11 +507,12 @@ def api_imigracao():
     pais = request.args.get("pais", "ES")
     if dias not in (7, 30, 90) or pais not in PAISES_JORNAL.values():
         return jsonify({"erro": "parâmetro inválido"}), 400
+    _sob_demanda("coleta_imig", 30, lambda: coletar_imigracao(max_paginas=4))
     df = imigracao.ler(dias)
     df = df[df["pais"].str.contains(pais)]
     outro = imigracao.ler(dias)
     return jsonify({
-        "pais": pais, "dias": dias, "coleta": _imig,
+        "pais": pais, "dias": dias, "coleta": _estado("coleta_imig", _imig),
         "temas": list(imigracao.TEMAS),
         "manchetes": len(df),
         "outro_pais": int((~outro["pais"].str.contains(pais)).sum()),
@@ -405,9 +541,18 @@ def imagem_noticia():
     url = request.args.get("u", "")
     base = url.split("&w=")[0]
     with db.conexao() as con:
-        imigracao._preparar(con)
         if not con.execute("SELECT 1 FROM noticias_imigracao WHERE imagem = ? LIMIT 1", (base,)).fetchone():
             abort(404)
+    if NUVEM:
+        try:
+            r = fontes.requests.get(url, headers=imigracao.NAVEGADOR, timeout=(5, 15))
+            r.raise_for_status()
+        except Exception:
+            abort(404)
+        if not r.headers.get("content-type", "").startswith("image/") or len(r.content) > 5_000_000:
+            abort(404)
+        return Response(r.content, mimetype=_tipo_imagem(r.content[:12]),
+                        headers={"Cache-Control": "private, max-age=604800"})
     IMAGENS.mkdir(parents=True, exist_ok=True)
     arq = IMAGENS / hashlib.sha1(url.encode()).hexdigest()
     if not arq.exists():
@@ -424,13 +569,13 @@ def imagem_noticia():
 
 @app.post("/api/imigracao/atualizar")
 def api_imigracao_atualizar():
-    coletar_imigracao()
+    coletar_imigracao(max_paginas=4 if NUVEM else 8)
     return jsonify(_imig)
 
 
 @app.post("/api/atualizar")
 def api_atualizar():
-    coletar_agora()
+    coletar_cambio() if NUVEM else coletar_agora()   # na nuvem cada requisição tem tempo limitado
     return jsonify(_ultima_coleta)
 
 

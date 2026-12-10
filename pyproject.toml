@@ -1,0 +1,16 @@
+[project]
+name = "radar-do-cambio"
+version = "1.0.0"
+description = "Bot de euro, dólar e real com painel, jornal de imigração e painel de vistos"
+requires-python = ">=3.11"
+dependencies = [
+    "requests",
+    "pandas",
+    "numpy",
+    "flask",
+    "truststore",
+    "psycopg[binary]",
+]
+
+[tool.vercel]
+entrypoint = "servidor:app"

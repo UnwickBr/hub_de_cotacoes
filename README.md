@@ -142,3 +142,36 @@ brasileiro sem outra cidadania europeia.
   vistos é exigido e as fontes. Dá para filtrar por visto e marcar o que já tem.
 
 Não é aconselhamento jurídico: confirme no consulado antes de decidir.
+
+## Publicar na Vercel
+
+Na nuvem não há um processo sempre ligado nem disco permanente. Por isso, ali o bot funciona
+assim:
+
+- **Banco:** Postgres (por exemplo, Neon), indicado pela variável `DATABASE_URL`. No PC, sem essa
+  variável, continua o SQLite de sempre.
+- **Coleta sob demanda:** ao abrir o painel, o bot coleta se os dados tiverem mais de 30 min (câmbio
+  e imigração). No gráfico ao vivo, a cotação atual é buscada a cada minuto e o Yahoo a cada 5 min.
+- **Cron diário:** `vercel.json` chama `/api/cron` uma vez por dia, que é o limite do plano grátis.
+- **Senha:** o painel pede a senha definida em `PAINEL_SENHA`.
+
+Passo a passo:
+
+1. No projeto da Vercel, em **Storage** (ou Marketplace), crie um banco **Neon Postgres** e conecte
+   ao projeto. Isso cria a variável `DATABASE_URL`.
+2. Em **Settings → Environment Variables**, crie:
+   - `PAINEL_SENHA`: a senha do painel;
+   - `CRON_SECRET`: um texto longo e aleatório, para o cron;
+   - `FLASK_SECRET` (opcional): outro texto aleatório.
+3. Faça um novo deploy (Redeploy).
+4. Opcional: para levar o histórico do PC para a nuvem, no PC:
+
+   ```
+   set DATABASE_URL=<a URL do Neon>
+   python migrar_para_postgres.py
+   ```
+
+Limites: no plano grátis da Vercel, a coleta automática só roda uma vez por dia. Fora isso, os
+dados se atualizam quando você abre o painel, e essa abertura pode levar de 10 a 20 s se os dados
+estiverem velhos. As notificações do Windows não existem na nuvem; o Telegram funciona se
+`TELEGRAM_TOKEN` e `TELEGRAM_CHAT_ID` estiverem definidos.
