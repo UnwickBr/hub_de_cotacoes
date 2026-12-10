@@ -158,7 +158,8 @@ def _conexao_pg():
     import psycopg
     con = _pg["con"]
     if con is None or con.closed:
-        con = psycopg.connect(DATABASE_URL, autocommit=True, connect_timeout=15)
+        # prepare_threshold=None: sem consultas preparadas, que quebram no pooler (PgBouncer) do Neon e do Supabase
+        con = psycopg.connect(DATABASE_URL, autocommit=True, connect_timeout=15, prepare_threshold=None)
         _pg["con"] = con
     if not _pg["pronto"]:
         with con.cursor() as cur:
