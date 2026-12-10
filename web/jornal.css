@@ -1,0 +1,168 @@
+/* Jornal de imigração, modo escuro: papel escuro, tinta clara e fios. Uma cor de destaque por país. */
+:root {
+  color-scheme: dark;
+  --papel: #0e0d0b; --papel-2: #1a1814; --tinta: #ece6da; --tinta-2: #bdb5a6; --tinta-3: #8b8477;
+  --fio: #2d2a25; --fio-forte: #6f6a60; --acento: #ff6f61;
+  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --sans: "Inter Tight", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", Consolas, monospace;
+}
+body.pais-PT { --acento: #4fc68d; }
+html, body { background: var(--papel); }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--tinta); font-family: var(--sans); font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+.wrap { width: min(1240px, 100% - 48px); margin-inline: auto; }
+.sr, .pular:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.pular:focus { position: fixed; top: 8px; left: 8px; z-index: 10; background: var(--tinta); color: var(--papel); padding: 8px 12px; }
+
+/* ------------------------------------------------ cabeçalho */
+.faixa { border-bottom: 1px solid var(--fio); font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-2); }
+.faixa-linha { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: 38px; gap: 16px; }
+.faixa-dir { justify-self: end; display: flex; align-items: center; gap: 14px; }
+.voltar:hover { color: var(--acento); }
+.btn-texto { border: 1px solid var(--tinta); background: transparent; color: var(--tinta); font-family: var(--mono); font-size: 10.5px;
+  letter-spacing: .08em; text-transform: uppercase; padding: 4px 10px; cursor: pointer; }
+.btn-texto:hover { background: var(--tinta); color: var(--papel); }
+.btn-texto:disabled { opacity: .5; cursor: progress; }
+
+.cabeca { text-align: center; padding: 34px 0 18px; }
+.sobretitulo { margin: 0 0 6px; font-family: var(--mono); font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--tinta-3); }
+.nome-jornal { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(56px, 9vw, 118px); line-height: .92; letter-spacing: -.02em; }
+.nome-jornal em { color: var(--acento); }
+.linha-fina { margin: 14px 0 0; font-family: var(--serif); font-style: italic; font-size: 19px; color: var(--tinta-2); }
+
+.edicoes { display: flex; justify-content: center; gap: 0; border-top: 3px double var(--fio-forte); border-bottom: 1px solid var(--fio-forte); }
+.edicoes a { display: inline-flex; align-items: center; gap: 10px; padding: 12px 28px; font-family: var(--serif); font-size: 22px;
+  color: var(--tinta-3); border-inline: 1px solid transparent; transition: color .2s; }
+.edicoes a:hover { color: var(--tinta); }
+.edicoes a.ativo { color: var(--tinta); background: var(--papel-2); border-inline-color: var(--fio); }
+.bandeira { width: 22px; height: 15px; display: inline-block; border: 1px solid rgba(255,255,255,.18); }
+.b-ES { background: linear-gradient(#aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75%); }
+.b-PT { background: linear-gradient(90deg, #046a38 0 40%, #da291c 40%); }
+
+.editorias { border-bottom: 1px solid var(--fio); position: sticky; top: 0; z-index: 5; background: rgba(14, 13, 11, .9); backdrop-filter: blur(6px); }
+.editorias-linha { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.editorias-linha button { flex: none; border: 0; background: none; padding: 12px 12px 10px; font-size: 13.5px; font-weight: 500; color: var(--tinta-2);
+  border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap; }
+.editorias-linha button i { font-style: normal; font-family: var(--mono); font-size: 10.5px; color: var(--tinta-3); margin-left: 4px; }
+.editorias-linha button:hover { color: var(--tinta); }
+.editorias-linha button.ativo { color: var(--tinta); border-bottom-color: var(--acento); }
+
+/* ------------------------------------------------ peças de matéria */
+.chapeu { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--acento); margin-bottom: 8px; }
+.manchete { font-family: var(--serif); font-weight: 400; letter-spacing: -.01em; margin: 0; }
+.manchete a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.credito { margin-top: 10px; font-size: 12.5px; color: var(--tinta-3); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.credito b { color: var(--tinta-2); font-weight: 600; }
+.selo-n { font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; padding: 2px 7px; border: 1px solid var(--fio); color: var(--tinta-2); }
+
+/* ------------------------------------------------ fotos */
+.foto { display: block; overflow: hidden; background: var(--papel-2); aspect-ratio: 16 / 9; margin-bottom: 14px; }
+.foto img { width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.92); transition: transform .5s ease, filter .3s; }
+.foto:hover img { transform: scale(1.025); filter: saturate(1.05); }
+.foto--capa { margin-bottom: 20px; aspect-ratio: 21 / 9; max-height: 380px; width: 100%; }
+.foto--mini { width: 74px; aspect-ratio: 1; margin: 2px 0 0; }
+.linha-fina-materia { margin: 14px 0 0; max-width: 62ch; font-size: 16.5px; line-height: 1.5; color: var(--tinta-2); }
+
+/* ------------------------------------------------ capa */
+.capa { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 0; padding: 30px 0 36px; border-bottom: 1px solid var(--fio-forte); }
+.capa-principal { padding-right: 36px; border-right: 1px solid var(--fio); }
+.destaque .manchete { font-size: clamp(38px, 4.6vw, 64px); line-height: 1.02; }
+.destaque .credito { font-size: 13.5px; margin-top: 16px; }
+.tambem { margin: 10px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.tambem li { display: grid; grid-template-columns: 130px 1fr; gap: 14px; font-size: 14px; }
+.tambem li span { font-family: var(--mono); font-size: 10.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); padding-top: 3px; }
+.tambem li a:hover { color: var(--acento); }
+.tambem-rot { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--fio); font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--tinta-3); }
+
+.secundarias { display: grid; grid-template-columns: 1fr 1fr; margin-top: 30px; border-top: 1px solid var(--fio-forte); }
+.secundarias article { padding: 20px 24px 0 0; }
+.secundarias article + article { padding: 20px 0 0 24px; border-left: 1px solid var(--fio); }
+.secundarias .manchete { font-size: 28px; line-height: 1.08; }
+
+.ultima-hora { padding-left: 28px; }
+.rotulo-secao { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; padding-bottom: 10px; border-bottom: 2px solid var(--tinta);
+  font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; }
+.pulso { width: 8px; height: 8px; border-radius: 50%; background: var(--acento); animation: pulso 2s ease-out infinite; }
+@keyframes pulso { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--acento) 50%, transparent); } 100% { box-shadow: 0 0 0 9px transparent; } }
+.lista-hora { list-style: none; margin: 0; padding: 0; }
+.lista-hora li { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--fio); }
+.lista-hora time { font-family: var(--mono); font-size: 12px; color: var(--acento); padding-top: 2px; }
+.lista-hora a { font-family: var(--serif); font-size: 18.5px; line-height: 1.18; }
+.lista-hora a:hover { color: var(--acento); }
+.lista-hora small { display: block; margin-top: 4px; font-family: var(--sans); font-size: 11.5px; color: var(--tinta-3); }
+
+/* ------------------------------------------------ editorias */
+.bloco { padding: 34px 0 6px; border-bottom: 1px solid var(--fio-forte); }
+.bloco-cab { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1px solid var(--fio); padding-bottom: 10px; }
+.titulo-secao { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1; }
+.titulo-secao em { color: var(--acento); }
+.ver-tudo { border: 0; background: none; padding: 0; font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2); cursor: pointer; }
+.ver-tudo:hover { color: var(--acento); }
+.bloco-grade { display: grid; grid-template-columns: repeat(4, 1fr); }
+.bloco-grade article { padding: 18px 20px 26px; border-left: 1px solid var(--fio); }
+.bloco-grade article:first-child { padding-left: 0; border-left: 0; }
+.bloco-grade article:last-child { padding-right: 0; }
+.bloco-grade .manchete { font-size: 22px; line-height: 1.12; }
+.bloco-grade article:first-child .manchete { font-size: 26px; }
+
+/* ------------------------------------------------ arquivo */
+.arquivo { padding: 40px 0 70px; }
+.arquivo-cab { display: flex; align-items: end; justify-content: space-between; gap: 18px; flex-wrap: wrap; border-bottom: 2px solid var(--tinta); padding-bottom: 14px; }
+.arquivo-ctrl { display: flex; gap: 10px; flex-wrap: wrap; }
+.seg { display: inline-flex; border: 1px solid var(--tinta); }
+.seg button { border: 0; background: none; padding: 7px 12px; font-size: 12.5px; color: var(--tinta-2); cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--tinta); }
+.seg button.ativo { background: var(--tinta); color: var(--papel); }
+.busca input { width: 280px; max-width: 100%; height: 100%; min-height: 34px; padding: 0 12px; border: 1px solid var(--tinta); background: var(--papel);
+  color: var(--tinta); font: inherit; font-size: 13.5px; }
+.busca input:focus { outline: 2px solid var(--acento); outline-offset: -1px; }
+.contagem { margin: 12px 0 0; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-3); }
+.dia { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--fio); }
+.dia h3 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.1; position: sticky; top: 60px; align-self: start; }
+.dia h3 small { display: block; margin-top: 4px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--tinta-3); }
+.dia ol { list-style: none; margin: 0; padding: 0; }
+.dia li { display: grid; grid-template-columns: 52px 1fr; gap: 10px; padding: 9px 0; }
+.dia li + li { border-top: 1px dotted var(--fio); }
+.dia time { font-family: var(--mono); font-size: 12px; color: var(--tinta-3); padding-top: 3px; }
+.dia li a { font-family: var(--serif); font-size: 20px; line-height: 1.2; }
+.dia li a:hover { color: var(--acento); }
+.dia li small { display: block; margin-top: 3px; font-size: 12px; color: var(--tinta-3); }
+.vazio { padding: 50px 0; text-align: center; font-family: var(--serif); font-style: italic; font-size: 22px; color: var(--tinta-3); }
+
+/* ------------------------------------------------ rodapé e aviso */
+.rodape { border-top: 3px double var(--fio-forte); padding: 22px 0 40px; font-size: 12.5px; color: var(--tinta-3); }
+.rodape-linha { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.aviso { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--tinta); color: var(--papel); padding: 10px 16px; font-size: 13.5px; z-index: 20; }
+
+/* ------------------------------------------------ telas menores */
+@media (max-width: 1100px) {
+  .capa { grid-template-columns: 1fr; }
+  .capa-principal { padding-right: 0; border-right: 0; }
+  .ultima-hora { padding: 30px 0 0; margin-top: 30px; border-top: 1px solid var(--fio-forte); }
+  .bloco-grade { grid-template-columns: 1fr 1fr; }
+  .bloco-grade article:nth-child(3) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 32px); }
+  .faixa-linha { grid-template-columns: 1fr auto; }
+  .faixa-linha > span:first-child { display: none; }
+  #atualizado { display: none; }
+  .cabeca { padding-top: 24px; }
+  .edicoes a { padding: 10px 16px; font-size: 19px; }
+  .secundarias { grid-template-columns: 1fr; }
+  .secundarias article + article { padding: 20px 0 0; border-left: 0; border-top: 1px solid var(--fio); margin-top: 20px; }
+  .tambem li { grid-template-columns: 1fr; gap: 2px; }
+  .bloco-grade { grid-template-columns: 1fr; }
+  .bloco-grade article { padding: 16px 0; border-left: 0; }
+  .bloco-grade article + article { border-top: 1px solid var(--fio); }
+  .dia { grid-template-columns: 1fr; gap: 8px; }
+  .dia h3 { position: static; }
+  .rodape-linha { grid-template-columns: 1fr; gap: 12px; }
+  .busca input { width: 100%; }
+  .arquivo-ctrl, .busca { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .pulso { animation: none; } }

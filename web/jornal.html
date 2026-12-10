@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0d0b">
+<title>Imigração · Radar do Câmbio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e0d0b'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='20' text-anchor='middle' fill='%23ece6da'%3EI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/web/fonts/fonts.css">
+<link rel="stylesheet" href="/web/jornal.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para as notícias</a>
+
+<header class="topo">
+  <div class="faixa">
+    <div class="wrap faixa-linha">
+      <span id="data-edicao">—</span>
+      <a href="/" class="voltar">← Radar do Câmbio</a>
+      <span class="faixa-dir"><span id="atualizado"></span>
+        <button type="button" id="btn-atualizar" class="btn-texto">Atualizar</button></span>
+    </div>
+  </div>
+
+  <div class="wrap cabeca">
+    <p class="sobretitulo">Imigração e imigrantes · notícias reunidas dos jornais</p>
+    <h1 class="nome-jornal">Imigração <em id="nome-pais">—</em></h1>
+    <p class="linha-fina" id="linha-fina"></p>
+  </div>
+
+  <nav class="wrap edicoes" aria-label="País">
+    <a href="/imigracao/espanha" data-pais="ES"><span class="bandeira b-ES" aria-hidden="true"></span>Espanha</a>
+    <a href="/imigracao/portugal" data-pais="PT"><span class="bandeira b-PT" aria-hidden="true"></span>Portugal</a>
+  </nav>
+
+  <nav class="editorias" aria-label="Editorias">
+    <div class="wrap editorias-linha" id="editorias"></div>
+  </nav>
+</header>
+
+<main id="conteudo" class="wrap">
+  <section class="capa" aria-label="Destaques">
+    <div class="capa-principal" id="capa-principal"></div>
+    <aside class="ultima-hora" aria-labelledby="t-ultima">
+      <h2 class="rotulo-secao" id="t-ultima"><i class="pulso" aria-hidden="true"></i>Última hora</h2>
+      <ol class="lista-hora" id="ultima-hora"></ol>
+    </aside>
+  </section>
+
+  <section class="editorias-blocos" id="blocos" aria-label="Por editoria"></section>
+
+  <section class="arquivo" aria-labelledby="t-arquivo">
+    <div class="arquivo-cab">
+      <h2 class="titulo-secao" id="t-arquivo">Todas as notícias</h2>
+      <div class="arquivo-ctrl">
+        <div class="seg" id="seg-dias" role="group" aria-label="Período">
+          <button type="button" data-d="7" class="ativo">7 dias</button>
+          <button type="button" data-d="30">30 dias</button>
+          <button type="button" data-d="90">90 dias</button>
+        </div>
+        <label class="busca"><span class="sr">Buscar</span>
+          <input id="busca" type="search" placeholder="Buscar nas manchetes ou jornais"></label>
+      </div>
+    </div>
+    <p class="contagem" id="contagem"></p>
+    <div id="arquivo-lista"></div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape-linha">
+    <span>Manchetes do Google Notícias (edições Espanha, Portugal e Brasil), atualizadas a cada 30 minutos.
+      As notícias pertencem aos jornais citados; cada título leva à matéria original.</span>
+    <span>Destaques e editorias saem de regras fixas: quantos jornais deram a notícia, o tema e a hora.
+      Nada é escrito ou escolhido por IA.</span>
+  </div>
+</footer>
+
+<div class="aviso" id="aviso" role="status" hidden></div>
+<script src="/web/jornal.js" defer></script>
+</body>
+</html>

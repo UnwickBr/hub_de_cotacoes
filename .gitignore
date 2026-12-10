@@ -1,0 +1,6 @@
+# dados locais: banco de cotações/notícias e cache das fotos (gerados ao rodar o bot)
+dados/
+__pycache__/
+*.pyc
+.env
+*.log

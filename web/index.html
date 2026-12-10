@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<title>Radar do Câmbio · euro, dólar e real</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2308090b'/%3E%3Cpath d='M8 22a10 10 0 0 1 16 0M11 22a6 6 0 0 1 10 0' stroke='%23dcc28a' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='22' r='2' fill='%23dcc28a'/%3E%3C/svg%3E">
+<link rel="preload" href="/web/fonts/InterTight-normal-300-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/web/fonts/fonts.css">
+<link rel="stylesheet" href="/web/style.css">
+<script src="/plotly.min.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ================= NAV ================= -->
+<header class="nav-wrap">
+  <nav class="nav glass appear appear--soft" style="--d:.05s" aria-label="Principal">
+    <a class="marca" href="#topo" aria-label="Radar do Câmbio, início">
+      <svg class="marca-svg" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M5 23a13 13 0 0 1 22 0" /><path d="M9.5 23a8 8 0 0 1 13 0" /><circle cx="16" cy="23" r="2.4" />
+      </svg>
+      <span class="marca-a">radar</span><span class="marca-b">do câmbio</span>
+    </a>
+    <div class="nav-links">
+      <a href="#moedas">Moedas</a><a href="#analise">Análise</a><a href="#mercado">Mercado</a><a href="#intraday">Ao vivo</a>
+      <a href="#noticias">Notícias</a><a href="#historico">Histórico</a><a href="/imigracao/espanha" class="link-aba">Imigração</a>
+    </div>
+    <div class="nav-dir">
+      <div class="seg seg-moeda" id="seg-moeda" role="group" aria-label="Moeda"></div>
+      <span class="ao-vivo" id="ao-vivo"><i></i><span>AO VIVO</span></span>
+      <button class="btn btn-ouro" id="btn-atualizar" type="button">
+        <span class="btn-txt">Atualizar</span>
+        <span class="btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3"/></svg></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+<!-- ================= HERO ================= -->
+<section class="hero" id="topo" aria-labelledby="h1">
+  <div class="hero-curva" aria-hidden="true">
+    <svg id="curva" viewBox="0 0 1000 400" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="g-area" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#dcc28a" stop-opacity=".22" class="cv-stop"/>
+          <stop offset=".7" stop-color="#dcc28a" stop-opacity=".03" class="cv-stop"/>
+          <stop offset="1" stop-color="#dcc28a" stop-opacity="0" class="cv-stop"/>
+        </linearGradient>
+      </defs>
+      <g id="curva-guias"></g>
+      <path id="curva-area" fill="url(#g-area)"/>
+      <path id="curva-linha" fill="none"/>
+    </svg>
+    <div class="curva-rotulos" id="curva-rotulos"></div>
+    <span class="curva-ponto" id="curva-ponto"></span>
+  </div>
+
+  <div class="hero-grade">
+    <div class="hero-esq">
+      <p class="eyebrow appear appear--soft" style="--d:.2s" id="hero-eyebrow">EUR / BRL · COMERCIAL · VENDA</p>
+      <h1 id="h1">
+        <span class="linha"><span class="appear appear--mask" style="--d:.32s" id="h1-a">O euro hoje</span></span>
+        <span class="linha"><span class="appear appear--mask" style="--d:.46s" id="h1-b">em análise.</span></span>
+      </h1>
+      <p class="preco appear appear--soft" style="--d:.55s" aria-live="polite">
+        <span class="preco-moeda">R$</span><span class="preco-num" id="preco">—</span>
+      </p>
+      <div class="chips appear appear--soft" style="--d:.8s" id="chips"></div>
+      <p class="aviso-derivado" id="aviso-derivado" hidden></p>
+    </div>
+
+    <aside class="rec glass appear appear--side" style="--d:.7s" aria-labelledby="rec-titulo">
+      <div class="rec-topo">
+        <span class="micro">Recomendação agora</span>
+        <div class="seg seg-mini" id="seg-par-hero" role="group" aria-label="Cotação"></div>
+      </div>
+      <div class="rec-cab">
+        <div class="anel" role="img" id="anel" aria-label="Nota de compra">
+          <svg viewBox="0 0 120 120"><circle class="anel-trilho" cx="60" cy="60" r="52"/><circle class="anel-arco" id="anel-arco" cx="60" cy="60" r="52"/></svg>
+          <div class="anel-num"><b id="nota">—</b><span>/100</span></div>
+        </div>
+        <div>
+          <h2 class="rec-titulo" id="rec-titulo">—</h2>
+          <p class="rec-sub" id="rec-sub"></p>
+        </div>
+      </div>
+      <div class="rec-abas" role="tablist" aria-label="Detalhes da recomendação">
+        <button type="button" role="tab" aria-selected="true" aria-controls="aba-fazer" id="tab-fazer" class="ativo">O que fazer</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="aba-dicas" id="tab-dicas" tabindex="-1">Dicas</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="aba-porque" id="tab-porque" tabindex="-1">Por quê</button>
+      </div>
+      <div class="rec-aba" id="aba-fazer" role="tabpanel" aria-labelledby="tab-fazer">
+        <ol class="plano" id="rec-plano"></ol>
+      </div>
+      <div class="rec-aba" id="aba-dicas" role="tabpanel" aria-labelledby="tab-dicas" hidden>
+        <ul class="dicas" id="rec-dicas"></ul>
+      </div>
+      <p class="rec-origem">Regras fixas do bot aplicadas aos números de hoje. Nada é escrito por IA.</p>
+      <div class="rec-aba" id="aba-porque" role="tabpanel" aria-labelledby="tab-porque" hidden>
+        <ul class="rec-motivos" id="rec-motivos"></ul>
+      </div>
+      <div class="rec-faixa">
+        <span class="micro">Faixa provável em 7 dias</span>
+        <b id="rec-faixa">—</b>
+      </div>
+      <div class="rec-botoes">
+        <a class="btn btn-ouro" href="#analise"><span class="btn-txt">Ver análise</span>
+          <span class="btn-ico" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <a class="btn btn-fantasma" href="#noticias">Notícias</a>
+      </div>
+    </aside>
+  </div>
+
+  <dl class="faixa-numeros" id="faixa-numeros"></dl>
+</section>
+
+<!-- ================= 00 MOEDAS ================= -->
+<section class="secao" id="moedas" aria-labelledby="t-moedas">
+  <div class="container">
+    <header class="secao-cab secao-cab--linha revela">
+      <div>
+        <span class="indice">00 — Moedas</span>
+        <h2 id="t-moedas">Três moedas, <em>uma conta</em>.</h2>
+      </div>
+      <p class="lede lede--lado">Euro em reais = dólar em reais × euro em dólares. Quando uma delas sai do lugar, as outras duas mostram de onde veio o movimento.</p>
+    </header>
+    <div class="moedas-grade" id="moedas-grade"></div>
+    <div class="panel revela valores">
+      <div class="panel-cab panel-cab--ctl">
+        <div><h3>Valor das moedas</h3><p class="panel-sub" id="valores-sub"></p></div>
+        <div class="controles">
+          <div class="seg" id="seg-base" role="group" aria-label="Medir em">
+            <button data-base="BRL" type="button" class="ativo">Em reais</button>
+            <button data-base="USD" type="button">Em dólares</button>
+            <button data-base="EUR" type="button">Em euros</button>
+          </div>
+          <div class="seg" id="seg-valores" role="group" aria-label="Período">
+            <button data-d="30" type="button">1M</button><button data-d="90" type="button" class="ativo">3M</button>
+            <button data-d="180" type="button">6M</button><button data-d="400" type="button">1A</button>
+          </div>
+        </div>
+      </div>
+      <div class="valores-grade">
+        <div>
+          <div id="g-valores" class="graf graf--medio"></div>
+          <div class="legenda" id="legenda-valores"></div>
+        </div>
+        <div class="conversao">
+          <span class="micro">Conversão agora</span>
+          <table class="tabela tabela-conv" id="tab-conv"></table>
+          <p class="nota-rodape" id="conv-nota"></p>
+        </div>
+      </div>
+    </div>
+    <div class="panel revela relativo">
+      <div class="panel-cab panel-cab--ctl">
+        <div><h3>Quem subiu mais</h3><p class="panel-sub">Variação acumulada no período, com as três moedas partindo do mesmo ponto.</p></div>
+        <div class="seg" id="seg-relativo" role="group" aria-label="Período">
+          <button data-d="30" type="button">1M</button><button data-d="90" type="button" class="ativo">3M</button>
+          <button data-d="180" type="button">6M</button><button data-d="400" type="button">1A</button>
+        </div>
+      </div>
+      <div id="g-relativo" class="graf graf--medio"></div>
+      <div class="legenda" id="legenda-relativo"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 ANÁLISE ================= -->
+<section class="secao" id="analise" aria-labelledby="t-analise">
+  <div class="container">
+    <header class="secao-cab revela">
+      <span class="indice">01 — Análise</span>
+      <h2 id="t-analise">Por que a nota é <em id="t-nota">—</em>.</h2>
+    </header>
+    <div class="grade-5-7">
+      <div class="revela">
+        <p class="lede" id="analise-lede"></p>
+        <ul class="escala">
+          <li><i style="background:var(--down)"></i><b>70–100</b> Comprar agora</li>
+          <li><i style="background:#9fe0bd"></i><b>55–69</b> Bom momento: compre uma parte</li>
+          <li><i style="background:var(--mid)"></i><b>42–54</b> Neutro: parcele</li>
+          <li><i style="background:var(--up)"></i><b>0–41</b> Esperar</li>
+        </ul>
+      </div>
+      <div class="panel revela">
+        <div class="panel-cab"><h3>O que compõe a nota</h3><span class="micro">← esperar · comprar agora →</span></div>
+        <div class="barras" id="barras"></div>
+        <p class="nota-rodape">A nota soma o preço (55%), que mede se o euro está barato em relação aos últimos 90 dias, com a direção esperada (45%), que combina tendência, RSI e notícias.</p>
+      </div>
+    </div>
+    <div class="grade-3">
+      <article class="panel revela">
+        <div class="panel-cab"><h3>Onde o preço está</h3><span class="micro">90 dias</span></div>
+        <p class="panel-sub">Quantos dias o euro passou em cada faixa de preço. A linha marca hoje.</p>
+        <div id="g-dist" class="graf"></div>
+      </article>
+      <article class="panel revela">
+        <div class="panel-cab"><h3>RSI</h3><span class="micro" id="rsi-valor">14 dias</span></div>
+        <p class="panel-sub">Acima de 70, subiu rápido demais. Abaixo de 30, caiu rápido demais.</p>
+        <div id="g-rsi" class="graf"></div>
+      </article>
+      <article class="panel revela">
+        <div class="panel-cab"><h3>Distância da média</h3><span class="micro">30 dias</span></div>
+        <p class="panel-sub">Quanto o preço está acima ou abaixo da média do último mês.</p>
+        <div id="g-dist-media" class="graf"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 MERCADO ================= -->
+<section class="secao" id="mercado" aria-labelledby="t-mercado">
+  <div class="container">
+    <header class="secao-cab secao-cab--linha revela">
+      <div>
+        <span class="indice">02 — Mercado</span>
+        <h2 id="t-mercado"><span id="t-mercado-a">Um ano de euro</span>, <em>dia a dia</em>.</h2>
+      </div>
+      <div class="controles">
+        <div class="seg" id="seg-par" role="group" aria-label="Cotação"></div>
+        <div class="seg" id="seg-periodo" role="group" aria-label="Período">
+          <button data-d="30" type="button">1M</button><button data-d="90" type="button" class="ativo">3M</button>
+          <button data-d="180" type="button">6M</button><button data-d="400" type="button">1A</button>
+        </div>
+      </div>
+    </header>
+    <div class="panel panel--grande revela">
+      <dl class="periodo-numeros" id="periodo-numeros"></dl>
+      <div id="g-principal" class="graf graf--alto"></div>
+      <div class="legenda">
+        <span><i class="l-ouro"></i>Preço</span><span><i class="l-cinza"></i>Média 30 dias</span>
+        <span><i class="l-verde"></i>Abaixo: 20% mais baratos (90d)</span><span><i class="l-verm"></i>Acima: 20% mais caros (90d)</span>
+        <span><i class="l-barra"></i>Nota de compra do dia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 AO VIVO (MINUTO A MINUTO) ================= -->
+<section class="secao" id="intraday" aria-labelledby="t-intra">
+  <div class="container">
+    <header class="secao-cab secao-cab--linha revela">
+      <div>
+        <span class="indice">03 — Ao vivo</span>
+        <h2 id="t-intra"><span id="t-intra-a">O euro de hoje</span>, <em>minuto a minuto</em>.</h2>
+      </div>
+      <div class="controles">
+        <div class="seg" id="seg-par-intra" role="group" aria-label="Cotação"></div>
+        <div class="seg" id="seg-janela" role="group" aria-label="Período">
+          <button data-h="1" type="button">1h</button><button data-h="3" type="button">3h</button>
+          <button data-h="6" type="button" class="ativo">6h</button><button data-h="12" type="button">12h</button>
+          <button data-h="24" type="button">24h</button><button data-h="72" type="button">3d</button>
+        </div>
+        <div class="seg" id="seg-intervalo" role="group" aria-label="Agrupar a cada">
+          <button data-m="1" type="button">1 min</button><button data-m="5" type="button" class="ativo">5 min</button>
+          <button data-m="15" type="button">15 min</button><button data-m="30" type="button">30 min</button>
+          <button data-m="60" type="button">1 h</button>
+        </div>
+      </div>
+    </header>
+    <div class="panel panel--grande revela">
+      <dl class="periodo-numeros periodo-numeros--5" id="intra-numeros"></dl>
+      <div id="g-intra" class="graf graf--alto"></div>
+      <p class="intra-vazio" id="intra-vazio" hidden>Ainda não há cotações por minuto neste período. O bot grava uma por minuto enquanto o painel está aberto; volte em alguns minutos.</p>
+      <div class="legenda" id="intra-legenda">
+        <span><i class="l-ouro" id="intra-cor"></i>Fechamento de cada intervalo</span>
+        <span><i class="l-faixa"></i>Da mínima à máxima do intervalo</span>
+        <span id="intra-leg-calc"><i class="l-tracejado"></i><span id="intra-leg-calc-txt">Euro calculado (dólar × euro em dólares)</span></span>
+        <span><i class="l-cinza-ponto"></i>Preço no início do período</span>
+        <span><i class="l-barra-var"></i>Variação vs. intervalo anterior</span>
+      </div>
+      <p class="intra-rodape" id="intra-rodape"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 NOTÍCIAS ================= -->
+<section class="secao" id="noticias" aria-labelledby="t-noticias">
+  <div class="container">
+    <header class="secao-cab revela">
+      <span class="indice">04 — Notícias</span>
+      <h2 id="t-noticias">O que o mercado <em>está lendo</em>.</h2>
+    </header>
+    <div class="grade-5-7">
+      <div class="panel revela termometro">
+        <span class="micro">Índice das notícias · 4 dias</span>
+        <b class="termo-num" id="termo-num">—</b>
+        <p class="termo-frase" id="termo-frase"></p>
+        <div class="termo-regua"><i id="termo-marca"></i><span id="regua-cai">cai</span><span id="regua-sobe">sobe</span></div>
+        <div id="g-sent" class="graf"></div>
+      </div>
+      <div class="panel revela">
+        <div class="lista-cab">
+          <label class="busca"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg>
+            <input id="busca" type="search" placeholder="Buscar manchete ou fonte" aria-label="Buscar notícias"></label>
+          <div class="seg" id="seg-filtro" role="group" aria-label="Filtro">
+            <button data-f="efeito" class="ativo" type="button">Com efeito</button>
+            <button data-f="alta" type="button" id="f-alta">Sobe</button>
+            <button data-f="baixa" type="button" id="f-baixa">Cai</button>
+            <button data-f="todas" type="button">Todas</button>
+          </div>
+        </div>
+        <p class="micro lista-cont" id="not-cont"></p>
+        <div class="lista-not" id="lista-not"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 HISTÓRICO ================= -->
+<section class="secao" id="historico" aria-labelledby="t-hist">
+  <div class="container">
+    <header class="secao-cab revela">
+      <span class="indice">05 — Histórico</span>
+      <h2 id="t-hist">A nota <em>acerta</em>?</h2>
+    </header>
+    <div class="grade-7-5">
+      <div class="panel revela">
+        <div class="panel-cab"><h3 id="t-mensal">Média mensal</h3><span class="micro">12 meses</span></div>
+        <p class="panel-sub">Barra = média do mês. Traço = mínima e máxima.</p>
+        <div id="g-mensal" class="graf"></div>
+      </div>
+      <div class="panel revela">
+        <div class="panel-cab"><h3>Sinais emitidos</h3><span class="micro" id="sinais-cont"></span></div>
+        <p class="panel-sub">Cada vez que a recomendação do euro ou do dólar mudou, enquanto o bot estava rodando.</p>
+        <div class="rolagem"><table class="tabela" id="tab-sinais"></table></div>
+      </div>
+    </div>
+    <div class="panel revela teste">
+      <div class="panel-cab"><h3>Teste no último ano</h3><span class="micro" id="val-corr"></span></div>
+      <p class="panel-sub" id="val-desc"></p>
+      <div class="teste-grade">
+        <table class="tabela" id="tab-val"></table>
+        <div id="g-val" class="graf"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="container rodape-linha">
+    <span>Cotações: AwesomeAPI e Yahoo Finance. Notícias: Google Notícias, InfoMoney e Investing. Imigração: <a class="link-rodape" href="/imigracao/espanha">Espanha</a> · <a class="link-rodape" href="/imigracao/portugal">Portugal</a></span>
+    <span>Indicadores e notícias não preveem câmbio com certeza. Use para decidir quando parcelar a compra. Não é recomendação financeira.</span>
+  </div>
+  <div class="rodape-marca" aria-hidden="true">radar <em>do câmbio</em></div>
+</footer>
+
+<div class="grao" aria-hidden="true"></div>
+<div class="aviso" id="aviso" role="status" hidden></div>
+<script src="/web/app.js" defer></script>
+</body>
+</html>
