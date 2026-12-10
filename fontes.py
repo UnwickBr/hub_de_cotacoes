@@ -1,5 +1,6 @@
 """Coleta de cotações (AwesomeAPI) e de notícias (RSS)."""
 import html
+import os
 import re
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -18,6 +19,12 @@ except ImportError:
 API = "https://economia.awesomeapi.com.br/json"
 BRASILIA = timezone(timedelta(hours=-3))  # sem horário de verão desde 2019
 CABECALHO = {"User-Agent": "Mozilla/5.0 (cotacao-euro-bot)"}
+
+
+def _cab_awesome():
+    """Com a chave gratuita da AwesomeAPI (variável AWESOMEAPI_KEY), o limite é só seu: 100 mil consultas/mês."""
+    chave = os.getenv("AWESOMEAPI_KEY")
+    return {**CABECALHO, "x-api-key": chave} if chave else CABECALHO
 
 
 def _ts_para_texto(ts):
@@ -40,23 +47,51 @@ def _linha(par, item, origem):
 
 
 def cotacao_atual():
-    """Retorna {par: linha} com a cotação mais recente de cada par."""
-    r = requests.get(f"{API}/last/{','.join(PARES)}", headers=CABECALHO, timeout=20)
-    r.raise_for_status()
-    dados = r.json()
-    return {par: _linha(par, dados[par.replace("-", "")], "live") for par in PARES}
+    """Retorna {par: linha} com a cotação mais recente de cada par.
+
+    Se a AwesomeAPI recusar (ex.: 429, limite de consultas), usa o Yahoo para os pares que ele tem
+    (euro, dólar e euro em dólares; o turismo fica com o último valor guardado)."""
+    try:
+        r = requests.get(f"{API}/last/{','.join(PARES)}", headers=_cab_awesome(), timeout=20)
+        r.raise_for_status()
+        dados = r.json()
+        return {par: _linha(par, dados[par.replace("-", "")], "live") for par in PARES}
+    except Exception:
+        reserva = cotacao_yahoo()
+        if not reserva:
+            raise
+        return reserva
+
+
+def cotacao_yahoo():
+    """Cotação atual pelo Yahoo (preço médio entre compra e venda), no mesmo formato da AwesomeAPI."""
+    saida = {}
+    for par, simbolo in YAHOO.items():
+        try:
+            r = requests.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{simbolo}",
+                             params={"interval": "1d", "range": "1d"}, headers=CABECALHO, timeout=15)
+            r.raise_for_status()
+            m = r.json()["chart"]["result"][0]["meta"]
+            preco, ant, ts = float(m["regularMarketPrice"]), m.get("chartPreviousClose"), int(m["regularMarketTime"])
+        except Exception:
+            continue
+        saida[par] = {"par": par, "ts": ts, "data_hora": _ts_para_texto(ts), "compra": preco, "venda": preco,
+                      "maxima": float(m.get("regularMarketDayHigh") or preco),
+                      "minima": float(m.get("regularMarketDayLow") or preco),
+                      "variacao": (preco / ant - 1) * 100 if ant else 0.0, "origem": "yahoo"}
+    return saida
 
 
 def historico(par, dias=360):
     """Histórico diário (a API devolve até ~360 dias)."""
-    r = requests.get(f"{API}/daily/{par}/{dias}", headers=CABECALHO, timeout=30)
+    r = requests.get(f"{API}/daily/{par}/{dias}", headers=_cab_awesome(), timeout=30)
     r.raise_for_status()
     return [_linha(par, item, "historico") for item in r.json()]
 
 
 def recentes(par, n=100):
     """Últimas cotações do dia, ponto a ponto (a API devolve no máximo 100)."""
-    r = requests.get(f"{API}/{par}/{n}", headers=CABECALHO, timeout=20)
+    r = requests.get(f"{API}/{par}/{n}", headers=_cab_awesome(), timeout=20)
     r.raise_for_status()
     return [_linha(par, item, "intraday") for item in r.json()]
 

@@ -40,6 +40,11 @@ def coletar(silencioso=False):
     log = (lambda *a: None) if silencioso else print
     atuais = fontes.cotacao_atual()
     novas = db.salvar_cotacoes(list(atuais.values()))
+    if len(atuais) < len(PARES):  # fonte reserva sem algum par (ex.: turismo): usa o último guardado
+        try:
+            atuais = {**ultimas_cotacoes(), **atuais}
+        except Exception:
+            pass
 
     for par in PARES:
         if len(db.ler_cotacoes(par)) < 200:

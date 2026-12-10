@@ -320,13 +320,15 @@ def montar_intraday(par, horas, minutos):
     return _limpo(base)
 
 
-def _coletar_intraday(completo, com_yahoo=False, dias_yahoo=1):
+def _coletar_intraday(completo, com_yahoo=False, dias_yahoo=1, so_yahoo=False):
     """completo: busca os últimos 100 pontos de cada par (cobre buracos); senão só a cotação atual.
     com_yahoo: busca também o Yahoo (reserva), que já vem minuto a minuto. Uma fonte com erro não
     impede a outra de ser gravada."""
     linhas, erros = [], []
     try:
-        if completo:
+        if so_yahoo:
+            pass
+        elif completo:
             for par in PARES:
                 linhas += fontes.recentes(par)
         else:
@@ -494,10 +496,11 @@ def api_intraday():
     minutos = request.args.get("min", 5, type=int)
     if par not in PARES or horas not in JANELAS_H or minutos not in INTERVALOS_MIN:
         return jsonify({"erro": "parâmetro inválido"}), 400
-    # na nuvem: cotação atual a cada minuto e o Yahoo (minuto a minuto, 5 dias) a cada 5 minutos
-    _sob_demanda("coleta_yahoo", 5, lambda: _coletar_intraday(False, com_yahoo=True,
+    # na nuvem: o Yahoo (minuto a minuto) a cada 2 min; a AwesomeAPI só a cada 10 min, para não
+    # estourar o limite dela (os servidores da Vercel são compartilhados com outros projetos)
+    _sob_demanda("coleta_yahoo", 2, lambda: _coletar_intraday(False, com_yahoo=True, so_yahoo=True,
                                                                dias_yahoo=5 if db.minutos_desde("yahoo_5d") > 1440 else 1))
-    _sob_demanda("coleta_intraday", 1, lambda: _coletar_intraday(False))
+    _sob_demanda("coleta_intraday", 10, lambda: _coletar_intraday(False))
     return jsonify(montar_intraday(par, horas, minutos))
 
 
